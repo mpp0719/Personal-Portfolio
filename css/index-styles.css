@@ -223,20 +223,27 @@
   line-height: 1.4;
 }
 
-/* Languages / Frameworks labels */
+/* Languages / Frameworks labels — match Figma: p tag has font-size 0 / line-height 0,
+     actual 20px text lives in inner spans, so labels don't collide with values below */
 .lang-label,
 .fw-label {
   position: absolute;
   left: 64px;
   font-family: "IBM Plex Mono", monospace;
   font-weight: 700;
-  font-size: 20px;
-  line-height: 1.4;
+  font-size: 0;
+  line-height: 0;
   color: #9caaba;
   white-space: pre-wrap;
   word-break: break-word;
   height: 25px;
   text-indent: 0;
+}
+
+.lang-label span,
+.fw-label span {
+  font-size: 20px;
+  line-height: 1.4;
 }
 
 .lang-label {
@@ -340,12 +347,12 @@
 
 .terminal-dots {
   position: absolute;
-  left: 19px;
-  top: 14px;
+  left: -240px;
+  top: -6px;
   font-family: "IBM Plex Mono", monospace;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 0;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 1;
   color: #9caaba;
   white-space: pre;
 }
@@ -360,6 +367,11 @@
 
 .terminal-dots .dot-green {
   color: #32d216;
+}
+
+/* Figma: dot spans carry leading-[1.4] while parent p has leading-[0] */
+.terminal-dots span {
+  line-height: 1.4;
 }
 
 .terminal-path {
