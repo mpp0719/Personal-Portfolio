@@ -1,0 +1,411 @@
+/* ==========================================================================
+   05 / Personal Qualities — qualities page
+   Pixel-perfect recreation of Figma design (node 1:361, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+  background: #10272b;
+}
+
+.nav-item.qualities .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.qualities .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 221px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 82px;
+  width: 720px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 58px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.heading p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.subtext {
+  position: absolute;
+  left: 64px;
+  top: 289px;
+  width: 620px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.subtext p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.principle-line {
+  position: absolute;
+  left: 64px;
+  top: 420px;
+  width: 550px;
+  height: 1px;
+  background: #26313f;
+}
+
+.principle-label {
+  position: absolute;
+  left: 64px;
+  top: 449px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
+.principle-quote {
+  position: absolute;
+  left: 64px;
+  top: 480px;
+  width: 600px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 33px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.principle-quote p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ------------------------------------------------------- Quality cards */
+.quality-card {
+  position: absolute;
+  top: 49px;
+  width: 302px;
+  height: 278px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.quality-card .number {
+  position: absolute;
+  left: 23px;
+  top: 21px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.quality-card .title {
+  position: absolute;
+  left: 23px;
+  top: 67px;
+  width: 254px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.quality-card .title p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.quality-card .description {
+  position: absolute;
+  left: 23px;
+  top: 146px;
+  width: 254px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.quality-card .description p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.quality-card .practice {
+  position: absolute;
+  left: 23px;
+  top: 235px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 9px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* Card 1 - Curious by default (teal accent) */
+.quality-card-1 {
+  left: 749px;
+}
+.quality-card-1 .number { color: #56f1e6; }
+.quality-card-1 .practice { color: #56f1e6; }
+
+/* Card 2 - Clarity over complexity (pink accent) */
+.quality-card-2 {
+  left: 1075px;
+}
+.quality-card-2 .number { color: #ea76d2; }
+.quality-card-2 .practice { color: #ea76d2; }
+
+/* Card 3 - Attentive to the details (green accent) */
+.quality-card-3 {
+  left: 749px;
+  top: 351px;
+}
+.quality-card-3 .number { color: #d5f596; }
+.quality-card-3 .practice { color: #d5f596; }
+
+/* Card 4 - Grounded in real needs (teal accent) */
+.quality-card-4 {
+  left: 1075px;
+  top: 351px;
+}
+.quality-card-4 .number { color: #56f1e6; }
+.quality-card-4 .practice { color: #56f1e6; }
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-next {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+  cursor: pointer;
+}
