@@ -1,0 +1,483 @@
+/* ==========================================================================
+   04 / Projects — projects page
+   Pixel-perfect recreation of Figma design (node 1:293, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+  background: #10272b;
+}
+
+.nav-item.projects .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.projects .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 212px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 74px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.subtext {
+  position: absolute;
+  left: 64px;
+  top: 162px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 17px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.subtext p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ------------------------------------------------------- Project cards */
+.project-card {
+  position: absolute;
+  top: 227px;
+  width: 422px;
+  height: 442px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.project-card .arch-preview {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  width: 390px;
+  height: 156px;
+  background: #0b1018;
+  overflow: hidden;
+}
+
+.project-card .arch-label {
+  position: absolute;
+  left: 16px;
+  top: 12px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.project-card .module-box {
+  position: absolute;
+  top: 57px;
+  height: 48px;
+  background: #15232b;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.project-card .module-box .module-label {
+  position: absolute;
+  left: 9px;
+  top: 15px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.project-card .arch-detail {
+  position: absolute;
+  left: 16px;
+  top: 125px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: pre;
+}
+
+.project-card .tech-stack {
+  position: absolute;
+  left: 23px;
+  top: 193px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.project-card .title {
+  position: absolute;
+  left: 23px;
+  top: 224px;
+  width: 374px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.4;
+  color: #edf3fa;
+}
+
+.project-card .description {
+  position: absolute;
+  left: 23px;
+  top: 310px;
+  width: 374px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.project-card .description p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.project-card .divider {
+  position: absolute;
+  left: 23px;
+  top: 380px;
+  width: 374px;
+  height: 1px;
+  background: #26313f;
+}
+
+.project-card .repo-link {
+  position: absolute;
+  left: 23px;
+  top: 399px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 1.4;
+  white-space: pre;
+  cursor: pointer;
+}
+
+/* Card 1 - TCM Clinic (teal accent) */
+.project-card-1 {
+  left: 64px;
+}
+.project-card-1 .arch-label { color: #56f1e6; }
+.project-card-1 .module-box {
+  width: 112px;
+  color: #edf3fa;
+}
+.project-card-1 .module-box.patients { left: 16px; }
+.project-card-1 .module-box.visits { left: 138px; }
+.project-card-1 .module-box.payments { left: 260px; }
+.project-card-1 .tech-stack { color: #56f1e6; }
+.project-card-1 .repo-link { color: #56f1e6; }
+
+/* Card 2 - Retail Inventory OOP Refactor (pink accent) */
+.project-card-2 {
+  left: 509px;
+}
+.project-card-2 .arch-preview {
+  background: #0b1018;
+}
+.project-card-2 .arch-label { color: #ea76d2; }
+.project-card-2 .arch-detail {
+  font-family: "IBM Plex Mono", monospace;
+}
+.project-card-2 .exe-label {
+  position: absolute;
+  left: 20px;
+  top: 46px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+.project-card-2 .arrow-label {
+  position: absolute;
+  left: 20px;
+  top: 79px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+.project-card-2 .services-label {
+  position: absolute;
+  left: 20px;
+  top: 112px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+}
+.project-card-2 .tech-stack { color: #ea76d2; }
+.project-card-2 .repo-link { color: #ea76d2; }
+
+/* Card 3 - SmartCampus Connect (green accent) */
+.project-card-3 {
+  left: 954px;
+}
+.project-card-3 .arch-label { color: #d5f596; }
+.project-card-3 .jar-label {
+  position: absolute;
+  left: 20px;
+  top: 45px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #d5f596;
+  white-space: nowrap;
+}
+.project-card-3 .service-line {
+  position: absolute;
+  left: 20px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: pre;
+}
+.project-card-3 .service-line.line-1 { top: 79px; }
+.project-card-3 .service-line.line-2 { top: 108px; }
+.project-card-3 .tech-stack { color: #d5f596; }
+.project-card-3 .title {
+  line-height: 0;
+}
+.project-card-3 .title p {
+  margin: 0;
+  line-height: 1.4;
+}
+.project-card-3 .repo-link { color: #d5f596; }
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-next {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+  cursor: pointer;
+}
