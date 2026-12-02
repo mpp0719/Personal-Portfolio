@@ -275,6 +275,10 @@
   color: #56f1e6;
 }
 
+.profile-card .profile-label.name {
+  top: 83px;
+}
+
 .profile-card .profile-value.name {
   top: 104px;
 }
