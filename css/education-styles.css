@@ -1,0 +1,494 @@
+/* ==========================================================================
+   03 / Education — education page
+   Pixel-perfect recreation of Figma design (node 1:231, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+  background: #10272b;
+}
+
+.nav-item.education .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.education .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 202px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 81px;
+  width: 623px;
+  height: 150px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.heading p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.timeline-label {
+  position: absolute;
+  left: 713px;
+  top: 34px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.timeline-track {
+  position: absolute;
+  left: 723px;
+  top: 112px;
+  width: 5px;
+  height: 583px;
+  background: #26313f;
+  border: 1px solid #000;
+}
+
+.milestone {
+  position: absolute;
+  left: 721px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.milestone.current {
+  top: 112px;
+  background: #56f1e6;
+}
+
+.milestone.pre-u {
+  top: 340px;
+  background: #ea76d2;
+}
+
+.milestone.secondary {
+  top: 574px;
+  background: #d5f596;
+}
+
+.timeline-meta {
+  position: absolute;
+  left: 759px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.timeline-meta.current {
+  top: 65px;
+  color: #56f1e6;
+}
+
+.timeline-meta.pre-u {
+  top: 294px;
+  color: #ea76d2;
+}
+
+.timeline-meta.secondary {
+  top: 525px;
+  color: #d5f596;
+}
+
+.timeline-institute {
+  position: absolute;
+  left: 759px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.timeline-institute.current {
+  top: 97px;
+}
+
+.timeline-institute.pre-u {
+  top: 326px;
+}
+
+.timeline-institute.secondary {
+  top: 560px;
+}
+
+.timeline-degree {
+  position: absolute;
+  left: 759px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.timeline-degree.current {
+  top: 149px;
+}
+
+.timeline-degree.pre-u {
+  top: 378px;
+}
+
+.timeline-degree.secondary {
+  top: 612px;
+}
+
+.timeline-degree p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.timeline-degree .degree-specialization {
+  font-weight: 500;
+}
+
+.timeline-detail {
+  position: absolute;
+  left: 758px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: pre;
+}
+
+.timeline-detail.current {
+  top: 222px;
+}
+
+.timeline-detail.pre-u {
+  top: 422px;
+}
+
+.timeline-detail.secondary {
+  top: 656px;
+}
+
+/* ------------------------------------------------------- Learning in Practice card */
+.learning-card {
+  position: absolute;
+  left: 60px;
+  top: 255px;
+  width: 575px;
+  height: 380px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.learning-label {
+  position: absolute;
+  left: 23px;
+  top: 24px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.learning-heading {
+  position: absolute;
+  left: 23px;
+  top: 61px;
+  width: 498px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+}
+
+.learning-item {
+  position: absolute;
+  left: 23px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
+.learning-title {
+  position: absolute;
+  left: 82px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.learning-tech {
+  position: absolute;
+  left: 82px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+/* Item 1 */
+.learning-item.item-1 { top: 136px; width: 21px; }
+.learning-title.item-1 { top: 123px; width: 273px; }
+.learning-tech.item-1 { top: 149px; width: 115px; }
+
+/* Item 2 */
+.learning-item.item-2 { top: 199px; width: 21px; }
+.learning-title.item-2 { top: 186px; width: 406px; }
+.learning-tech.item-2 { top: 212px; width: 379px; }
+
+/* Item 3 */
+.learning-item.item-3 { top: 262px; width: 21px; }
+.learning-title.item-3 { top: 249px; width: 395px; }
+.learning-tech.item-3 { top: 275px; width: 92px; }
+
+/* Item 4 */
+.learning-item.item-4 { top: 325px; width: 21px; }
+.learning-title.item-4 { top: 312px; width: 395px; }
+.learning-tech.item-4 { top: 338px; width: 415px; }
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-next {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+  cursor: pointer;
+}
