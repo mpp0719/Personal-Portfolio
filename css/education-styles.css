@@ -218,8 +218,8 @@
 .milestone {
   position: absolute;
   left: 721px;
-  width: 9px;
-  height: 9px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
 }
 
@@ -347,7 +347,22 @@
 .learning-card {
   transition: border-color 0.08s ease, box-shadow 0.08s ease;
 }
-.learning-card:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.learning-card:hover { border-color: #ea76d2; box-shadow: 0 0 20px rgba(234, 118, 210, 0.55); }
+
+/* Water drop ripple on timeline dots */
+.milestone .ripple {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid;
+  box-shadow: 0 0 10px currentColor;
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  pointer-events: none;
+}
 
 /* ------------------------------------------------------- Learning in Practice card */
 .learning-card {
@@ -392,7 +407,7 @@
   font-family: "IBM Plex Mono", monospace;
   font-weight: 400;
   font-style: normal;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.4;
   color: #ea76d2;
   white-space: nowrap;

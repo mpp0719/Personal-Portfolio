@@ -94,6 +94,24 @@
     gsap.from('.learning-item, .learning-title, .learning-tech', {
       opacity: 0, x: -12, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 1.2
     });
+
+    // Glitch on heading lines (changed delay)
+    glitchCycle('.heading p:nth-of-type(1)', 0.4);
+    glitchCycle('.heading p:nth-of-type(2)', 1.4);
+
+    // Water drop ripple on timeline dots
+    initWaterRipples();
+
+    // Crazy left-right glitch on timeline meta labels — repeat every 2s
+    crazyGlitch('.timeline-meta.current', 0.3);
+    crazyGlitch('.timeline-meta.pre-u', 1.1);
+    crazyGlitch('.timeline-meta.secondary', 1.9);
+
+    // Glowing wave on 01–04
+    initItemGlow();
+
+    // Timeline institute hover -> respective color
+    initInstituteHover();
   }
 
   // ============================================================
@@ -542,6 +560,70 @@
     }
 
     next();
+  }
+
+  // Crazy left-right glitch — repeat every 2s
+  function crazyGlitch(target, delay) {
+    const el = document.querySelector(target);
+    if (!el) return;
+    gsap.to(el, {
+      x: [-6, 10, -10, 8, -8, 6, -4, 0],
+      duration: 0.5,
+      repeat: -1,
+      repeatDelay: 1.5,
+      ease: 'steps(8)',
+      delay: delay
+    });
+  }
+
+  // Water drop ripple on each timeline dot — different interval & delay per dot
+  function initWaterRipples() {
+    const intervals = [1.4, 1.8, 2.2];
+    const delays    = [0, 0.5, 1.0];
+    const colors    = ['#56f1e6', '#ea76d2', '#d5f596'];
+    document.querySelectorAll('.milestone').forEach(function (dot, i) {
+      const ripple = document.createElement('div');
+      ripple.className = 'ripple';
+      ripple.style.color = colors[i];
+      dot.appendChild(ripple);
+      gsap.set(ripple, { xPercent: -50, yPercent: -50, scale: 0, opacity: 1 });
+      gsap.to(ripple, {
+        scale: 6,
+        opacity: 0,
+        duration: 1.4,
+        ease: 'power2.out',
+        repeat: -1,
+        repeatDelay: intervals[i],
+        delay: delays[i]
+      });
+    });
+  }
+
+  // Slight glowing wave on 01–04 (text itself glows)
+  function initItemGlow() {
+    gsap.to('.learning-item', {
+      textShadow: '0 0 10px rgba(234, 118, 210, 0.9), 0 0 20px rgba(234, 118, 210, 0.5)',
+      duration: 1,
+      stagger: 0.3,
+      repeat: -1,
+      yoyo: true,
+      ease: 'sine.inOut'
+    });
+  }
+
+  // Timeline institute hover -> respective color
+  function initInstituteHover() {
+    document.querySelectorAll('.timeline-institute').forEach(function (inst) {
+      const color = inst.classList.contains('current') ? '#56f1e6' :
+                    inst.classList.contains('pre-u') ? '#ea76d2' :
+                    '#d5f596';
+      inst.addEventListener('mouseenter', function () {
+        gsap.to(inst, { color: color, duration: 0.2, ease: 'power2.out' });
+      });
+      inst.addEventListener('mouseleave', function () {
+        gsap.to(inst, { color: '#edf3fa', duration: 0.2, ease: 'power2.out' });
+      });
+    });
   }
 
   // Hover effects: profile-card border glow; skill-chips scale
