@@ -96,12 +96,52 @@
       });
     });
 
+    // Home page buttons
+    const btnExplore = document.querySelector('.btn-explore');
+    if (btnExplore) {
+      btnExplore.addEventListener('click', () => {
+        window.location.href = 'projects.html';
+      });
+    }
+    const btnAbout = document.querySelector('.btn-about');
+    if (btnAbout) {
+      btnAbout.addEventListener('click', () => {
+        window.location.href = 'about.html';
+      });
+    }
+
+    // Project repository links (projects.html)
+    const repoUrls = [
+      'https://github.com/mpp0719/TCM-Management-System',
+      'https://github.com/mpp0719/Computer-Retail-Outlet-Inventory-Monitoring-System-Object-Oriented-Refactored',
+      'https://github.com/ivankjy123/BITP-3123-Group-Project-Smart-Campus-Connect'
+    ];
+    document.querySelectorAll('.repo-link').forEach((el, i) => {
+      el.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.open(repoUrls[i], '_blank', 'noopener,noreferrer');
+      });
+      el.style.cursor = 'pointer';
+    });
+
     // Contact page external links
     document.querySelectorAll('.contact-card .icon-phone, .contact-card .icon-mail, .contact-card .icon-instagram').forEach(el => {
       el.style.cursor = 'pointer';
     });
 
-    // Phone card - no external link, just visual
+    // Phone card - copy number to clipboard, fallback to phone app
+    const phoneCard = document.querySelector('.contact-card.phone');
+    if (phoneCard) {
+      phoneCard.addEventListener('click', async () => {
+        const number = '+60132723806';
+        try {
+          await navigator.clipboard.writeText(number);
+        } catch (err) {
+          window.location.href = `tel:${number}`;
+        }
+      });
+    }
+
     // Email card - could open mailto
     const emailCard = document.querySelector('.contact-card.email');
     if (emailCard) {
