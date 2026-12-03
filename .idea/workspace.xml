@@ -6,9 +6,17 @@
   <component name="ChangeListManager">
     <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/education-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/education-styles.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/index-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index-styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/personal-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/personal-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/projects-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/projects-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/qualities-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/qualities-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/education.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

@@ -343,6 +343,12 @@
   top: 656px;
 }
 
+/* Learning card hover — cyberpunk glow, no translate */
+.learning-card {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+.learning-card:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+
 /* ------------------------------------------------------- Learning in Practice card */
 .learning-card {
   position: absolute;

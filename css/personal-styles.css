@@ -724,6 +724,18 @@
   white-space: pre-wrap;
 }
 
+/* Card hover — cyberpunk glow, no translate */
+.card-ytm,
+.card-cert,
+.card-ig,
+.card-gh {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+.card-ytm:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.card-cert:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.card-ig:hover { border-color: #ea76d2; box-shadow: 0 0 20px rgba(234, 118, 210, 0.55); }
+.card-gh:hover { border-color: #d5f596; box-shadow: 0 0 20px rgba(213, 245, 150, 0.55); }
+
 /* Icon positioning within cards */
 .icon-music,
 .icon-instagram,

@@ -322,6 +322,15 @@
   white-space: nowrap;
 }
 
+/* Quality card hover — cyberpunk glow, no translate */
+.quality-card {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+.quality-card-1:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.quality-card-2:hover { border-color: #ea76d2; box-shadow: 0 0 20px rgba(234, 118, 210, 0.55); }
+.quality-card-3:hover { border-color: #d5f596; box-shadow: 0 0 20px rgba(213, 245, 150, 0.55); }
+.quality-card-4:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+
 /* Card 1 - Curious by default (teal accent) */
 .quality-card-1 {
   left: 749px;

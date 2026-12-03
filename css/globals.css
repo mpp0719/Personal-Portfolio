@@ -13,7 +13,7 @@ body {
   font-family: "IBM Plex Mono", monospace;
   font-size: 14px;
   line-height: 1.4;
-  overflow-x: hidden;
+  overflow: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -42,6 +42,12 @@ a {
   --cyber-green: #d5f596;
   --cyber-text: #edf3fa;
   --cyber-muted: #9caaba;
+}
+
+/* Page starts hidden — entrance animation fades/undims it in (single transition, no flash) */
+.page {
+  opacity: 0;
+  transform: translateY(14px) scale(0.995);
 }
 
 /* Glitch text flicker */

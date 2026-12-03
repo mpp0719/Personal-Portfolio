@@ -1,35 +1,133 @@
 // Personal Portfolio - Animations (Phase 3)
-// Home page only. Linked from index.html.
+// Page-aware: runs entrance + content animations per page.
+// NOTE: prefers-reduced-motion intentionally ignored — animations always run.
 
 (function () {
   'use strict';
 
   console.log('[animations.js] loaded');
 
-  // NOTE: prefers-reduced-motion intentionally ignored — animations always run.
+  const page = document.querySelector('.page');
+  const pageName = page ? page.getAttribute('data-name') || '' : '';
 
+  // ============================================================
+  // Page entrance — ALL pages (fade in + undim)
+  // CSS starts page at opacity 0; GSAP animates to visible (single transition, no flash)
+  // ============================================================
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.to('.page', {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    duration: 0.26,
+    ease: 'power2.out'
+  });
+
+  // ============================================================
+  // 01 / Home
+  // ============================================================
+  if (pageName.indexOf('01 / Home') !== -1) {
+    initHomeAnimations();
+  }
+
+  // ============================================================
+  // 02 / About — fade page, content fade-up + skill chip stagger
+  // ============================================================
+  if (pageName.indexOf('02 / About') !== -1) {
+    gsap.from('.heading, .kicker, .tagline', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.bio-1 p, .bio-2 p', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 0.7
+    });
+    gsap.from('.profile-card', {
+      opacity: 0, y: 14, duration: 0.28, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.skill-chip', {
+      opacity: 0, y: 10, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 1.1
+    });
+  }
+
+  // ============================================================
+  // 03 / Education — fade page, timeline + learning card slide-up
+  // ============================================================
+  if (pageName.indexOf('03 / Education') !== -1) {
+    gsap.from('.heading, .kicker, .timeline-label', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.timeline-meta, .timeline-institute, .timeline-degree, .timeline-detail', {
+      opacity: 0, y: 10, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 0.6
+    });
+    gsap.from('.milestone', {
+      opacity: 0, scale: 0.7, duration: 0.26, stagger: 0.08, ease: 'power2.out', delay: 0.6
+    });
+    gsap.from('.learning-card', {
+      opacity: 0, y: 14, duration: 0.28, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.learning-item, .learning-title, .learning-tech', {
+      opacity: 0, x: -12, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 1.2
+    });
+  }
+
+  // ============================================================
+  // 04 / Projects — fade page, project cards slide-up stagger
+  // ============================================================
+  if (pageName.indexOf('04 / Projects') !== -1) {
+    gsap.from('.heading, .kicker, .subtext p', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.project-card', {
+      opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.5
+    });
+  }
+
+  // ============================================================
+  // 05 / Qualities — fade page, quality cards slide-up stagger
+  // ============================================================
+  if (pageName.indexOf('05 / Personal qualities') !== -1) {
+    gsap.from('.heading, .kicker, .subtext p, .principle-label, .principle-quote', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.quality-card', {
+      opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.6
+    });
+  }
+
+  // ============================================================
+  // 06 / Personal — fade page, cards slide-up stagger
+  // ============================================================
+  if (pageName.indexOf('06 / Personal Detail') !== -1) {
+    gsap.from('.heading, .kicker, .subtext, .profile-label', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.card-ytm, .card-cert, .card-ig, .card-gh', {
+      opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.5
+    });
+  }
+
+  // ============================================================
+  // 07 / Contact — fade page, contact cards + form slide-up
+  // ============================================================
+  if (pageName.indexOf('07 / Contact') !== -1) {
+    gsap.from('.heading, .kicker, .subtext p', {
+      opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
+    });
+    gsap.from('.contact-card', {
+      opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.5
+    });
+    gsap.from('.contact-form, .contact-divider, .contact-note', {
+      opacity: 0, y: 12, duration: 0.28, stagger: 0.05, ease: 'power2.out', delay: 0.9
+    });
+  }
+
+  // ============================================================
+  // Home page animations (only on index)
+  // ============================================================
   function initHomeAnimations() {
     console.log('[animations.js] initHomeAnimations');
 
-    if (!document.querySelector('.page[data-name="01 / Home"]')) {
-      console.log('[animations.js] not home page, skipping');
-      return;
-    }
-
-    gsap.registerPlugin(ScrollTrigger);
-
-    // ------------------------------------------------- Page entrance
-    gsap.from('.page', {
-      opacity: 0,
-      y: 14,
-      scale: 0.995,
-      duration: 0.26,
-      ease: 'power2.out'
-    });
-
-    // ------------------------------------------------- Type-loop — name: type-loop
-    // Types a code block line by line, holds, backspaces, types next block, repeats.
-    // Cursor follows the text like a real terminal. All durations < 0.45s.
+    // ------------------------------------------------- Terminal cursor blink (CSS-driven in globals.css)
     const cursor = document.querySelector('.terminal-cursor');
     const whoami = document.querySelector('.whoami');
     const handle = document.querySelector('.handle');
@@ -43,22 +141,22 @@
       { selector: '.code-close',  text: '};' },
     ];
 
-      const HUMAN_BLOCK = [
-          { selector: '.code-human',  text: 'const human = {' },
-          { selector: '.code-ram',    text: '    routine:         "Overslept",' },
-          { selector: '.code-cpu',    text: '    happiness:         "Unhappy", //Forgot to eat' },
-          { selector: '.code-playlist',text: '    playlist:   "Same playlist on loop",' },
-          { selector: '.code-hobby',  text: '    hobby:    "Fixing errors",' },
-          { selector: '.code-vibe',   text: '    vibe:        "Chaos but chilling"' },
-          { selector: '.code-close2', text: '};' },
-      ];
+    const HUMAN_BLOCK = [
+      { selector: '.code-human',  text: 'const human = {' },
+      { selector: '.code-ram',    text: '    ram:         "Forgets why I walked in",' },
+      { selector: '.code-cpu',    text: '    cpu:         "Overheating at 2 AM",' },
+      { selector: '.code-playlist',text: '    playlist:   "Same song on loop",' },
+      { selector: '.code-hobby',  text: '    hobby:    "Staring at screens",' },
+      { selector: '.code-vibe',   text: '    vibe:        "Controlled chaos"' },
+      { selector: '.code-close2', text: '};' },
+    ];
 
-    const TYPE_SPEED = 12;      // ms per char — each full block < 3s
-    const BS_SPEED  = 8;        // ms per char — snappy backspace
-    const HOLD_DEV  = 2000;     // wait after developer typed, before backspace
-    const HOLD_HUMAN= 2000;     // wait after human typed, before backspace
-    const GAP       = 1000;     // wait between backspace and next type
-    const LINE_GAP  = 40;       // ms gap between lines
+    const TYPE_SPEED = 12;
+    const BS_SPEED  = 8;
+    const HOLD_DEV  = 2000;
+    const HOLD_HUMAN= 2000;
+    const GAP       = 1000;
+    const LINE_GAP  = 40;
 
     function moveCursorTo(el) {
       if (!cursor || !el) return;
@@ -158,19 +256,17 @@
 
     typeLoop();
 
-    // ------------------------------------------------- Hero headings staggered fade-up
+    // ------------------------------------------------- Hero headings staggered fade-up — shows early
     gsap.from('.heading-1, .heading-2', {
       opacity: 0,
       y: 20,
       duration: 0.34,
       stagger: 0.08,
       ease: 'power2.out',
-      delay: 2.2
+      delay: 0.35
     });
 
     // ------------------------------------------------- Glitch cycle — name: glitch-cycle
-    // heading-1: glitches 2s / stops 2s, starts now
-    // heading-2: same cycle, delayed ~1s so they never glitch at once
     function glitchCycle(target, delay) {
       const el = document.querySelector(target);
       if (!el) return;
@@ -192,7 +288,7 @@
       yoyo: true,
       ease: 'sine.inOut',
       filter: 'drop-shadow(0 0 6px rgba(86,241,230,0.35)) drop-shadow(0 0 6px rgba(234,118,210,0.25))',
-      delay: 2.6
+      delay: 0.9
     });
 
     // ------------------------------------------------- Bio text fade-up on scroll
@@ -302,5 +398,4 @@
   }
 
   // DOM is already ready since this script sits at the bottom of <body>
-  initHomeAnimations();
 })();
