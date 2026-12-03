@@ -43,15 +43,15 @@
       { selector: '.code-close',  text: '};' },
     ];
 
-    const HUMAN_BLOCK = [
-      { selector: '.code-human',  text: 'const human = {' },
-      { selector: '.code-ram',    text: '    ram:         "Forgets why I walked in",' },
-      { selector: '.code-cpu',    text: '    cpu:         "Overheating at 2 AM",' },
-      { selector: '.code-playlist',text: '    playlist:   "Same song on loop",' },
-      { selector: '.code-hobby',  text: '    hobby:    "Staring at screens",' },
-      { selector: '.code-vibe',   text: '    vibe:        "Controlled chaos"' },
-      { selector: '.code-close2', text: '};' },
-    ];
+      const HUMAN_BLOCK = [
+          { selector: '.code-human',  text: 'const human = {' },
+          { selector: '.code-ram',    text: '    routine:         "Overslept",' },
+          { selector: '.code-cpu',    text: '    happiness:         "Unhappy", //Forgot to eat' },
+          { selector: '.code-playlist',text: '    playlist:   "Same playlist on loop",' },
+          { selector: '.code-hobby',  text: '    hobby:    "Fixing errors",' },
+          { selector: '.code-vibe',   text: '    vibe:        "Chaos but chilling"' },
+          { selector: '.code-close2', text: '};' },
+      ];
 
     const TYPE_SPEED = 12;      // ms per char — each full block < 3s
     const BS_SPEED  = 8;        // ms per char — snappy backspace
