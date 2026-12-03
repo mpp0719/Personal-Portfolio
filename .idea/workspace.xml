@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: page transition effect, with layout entry effect.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/about-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/about-styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/qualities-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/qualities-styles.css" afterDir="false" />
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: about.html animations. skill-chips border glow left to right. typewriter profile info.">
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -24,23 +21,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000386" />
-      <entry key="MS500" value="1.002075968365256" />
-      <entry key="S2" value="1.2201072870148146" />
-      <entry key="S5" value="1.7732413034657888" />
-      <entry key="S10" value="2.5892207250257195" />
-      <entry key="S30" value="4.182985490259004" />
-      <entry key="S60" value="4.952129551135209" />
-      <entry key="M2" value="5.753820121206408" />
-      <entry key="M5" value="9.828440409343836" />
-      <entry key="M10" value="15.338075175348942" />
-      <entry key="M15" value="18.451521019509073" />
-      <entry key="M30" value="22.563997038284274" />
-      <entry key="H1" value="25.092511956471647" />
-      <entry key="H2" value="26.495495729116325" />
-      <entry key="H4" value="27.234607696070146" />
-      <entry key="D1" value="27.87057008693803" />
-      <entry key="W1" value="27.981463826327364" />
+      <entry key="MS100" value="1.0049383129561866" />
+      <entry key="MS500" value="1.59586938168415" />
+      <entry key="S2" value="3.8326502216507183" />
+      <entry key="S5" value="7.3912378864416155" />
+      <entry key="S10" value="11.231124839019119" />
+      <entry key="S30" value="18.182692477458" />
+      <entry key="S60" value="21.50968525719399" />
+      <entry key="M2" value="23.950247561305797" />
+      <entry key="M5" value="28.31501123424349" />
+      <entry key="M10" value="34.418058548698035" />
+      <entry key="M15" value="38.52428416858482" />
+      <entry key="M30" value="44.67145230877432" />
+      <entry key="H1" value="48.84473749439318" />
+      <entry key="H2" value="51.28550333500504" />
+      <entry key="H4" value="52.60658953018083" />
+      <entry key="D1" value="53.762568061007634" />
+      <entry key="W1" value="53.965951543456654" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -62,23 +59,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.07748173124618717" />
-      <entry key="MS500" value="0.6004476475491989" />
-      <entry key="S2" value="1.0574286265123276" />
-      <entry key="S5" value="1.6593533142704022" />
-      <entry key="S10" value="2.4969347425067117" />
-      <entry key="S30" value="4.130463365910713" />
-      <entry key="S60" value="4.920944501593962" />
-      <entry key="M2" value="5.736698637393072" />
-      <entry key="M5" value="9.821116558706862" />
-      <entry key="M10" value="15.334292705575152" />
-      <entry key="M15" value="18.448964622037384" />
-      <entry key="M30" value="22.56269839140805" />
-      <entry key="H1" value="25.091856798443104" />
-      <entry key="H2" value="26.495166585646867" />
-      <entry key="H4" value="27.234442718894133" />
-      <entry key="D1" value="27.870542533159853" />
-      <entry key="W1" value="27.981459888646206" />
+      <entry key="MS100" value="0.9707064410331782" />
+      <entry key="MS500" value="1.5849481780657593" />
+      <entry key="S2" value="3.8260376519636043" />
+      <entry key="S5" value="7.383877912298584" />
+      <entry key="S10" value="11.216945863596418" />
+      <entry key="S30" value="18.165131068513972" />
+      <entry key="S60" value="21.497018354773598" />
+      <entry key="M2" value="23.941597606671323" />
+      <entry key="M5" value="28.309179736425826" />
+      <entry key="M10" value="34.41412015647414" />
+      <entry key="M15" value="38.52133037488945" />
+      <entry key="M30" value="44.669775288862105" />
+      <entry key="H1" value="48.84384076380895" />
+      <entry key="H2" value="51.285039238662044" />
+      <entry key="H4" value="52.6063533913743" />
+      <entry key="D1" value="53.762528122452196" />
+      <entry key="W1" value="53.96594582350792" />
     </decayedShown>
   </component>
   <component name="ProjectLevelVcsManager">
@@ -99,11 +96,20 @@
       <option name="project" value="LOCAL" />
       <updated>1796332970144</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="feat: about.html animations. skill-chips border glow left to right. typewriter profile info.">
+      <option name="closed" value="true" />
+      <created>1796334157049</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796334157049</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: page transition effect, with layout entry effect." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: page transition effect, with layout entry effect." />
+    <MESSAGE value="feat: about.html animations. skill-chips border glow left to right. typewriter profile info." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: about.html animations. skill-chips border glow left to right. typewriter profile info." />
   </component>
 </project>

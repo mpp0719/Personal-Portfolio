@@ -498,21 +498,50 @@
     setTimeout(cycle, 1300);
   }
 
-  // Border glow wave across skill-chips, left → right, repeating
+  // Chip border glow: one chip glows at a time, left → right.
+  // Previous chip glows out as next glows in. After last chip, wait 1s, repeat.
+  // Each chip's glow picks a random color (~33% each: teal, pink, green).
   function initChipGlow() {
     const chips = Array.from(document.querySelectorAll('.skill-chip'))
       .sort(function (a, b) { return a.offsetLeft - b.offsetLeft; });
+    if (!chips.length) return;
 
-    gsap.to(chips, {
-      borderColor: '#56f1e6',
-      boxShadow: '0 0 14px rgba(86, 241, 230, 0.7), 0 0 0 rgba(0,0,0,0)',
-      duration: 0.25,
-      ease: 'power2.out',
-      stagger: 0.12,
-      repeat: -1,
-      yoyo: true,
-      yoyoEase: 'power2.in'
-    });
+    const presets = [
+      { border: '#56f1e6',  shadow: '0 0 14px rgba(86, 241, 230, 0.7), 0 0 0 rgba(0,0,0,0)' },
+      { border: '#ea76d2',  shadow: '0 0 14px rgba(234, 118, 210, 0.7), 0 0 0 rgba(0,0,0,0)' },
+      { border: '#d5f596',  shadow: '0 0 14px rgba(213, 245, 150, 0.7), 0 0 0 rgba(0,0,0,0)' }
+    ];
+
+    let i = 0;
+
+    function next() {
+      var p = presets[Math.floor(Math.random() * presets.length)]; // ~33% each
+      gsap.to(chips[i], {
+        borderColor: p.border,
+        boxShadow: p.shadow,
+        duration: 0.2,
+        ease: 'power2.out',
+        onComplete: function () {
+          gsap.to(chips[i], {
+            borderColor: '#26313f',
+            boxShadow: 'none',
+            duration: 0.2,
+            ease: 'power2.in',
+            onComplete: function () {
+              i++;
+              if (i < chips.length) {
+                next();
+              } else {
+                i = 0;
+                setTimeout(next, 1000);
+              }
+            }
+          });
+        }
+      });
+    }
+
+    next();
   }
 
   // Hover effects: profile-card border glow; skill-chips scale
