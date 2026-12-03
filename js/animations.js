@@ -24,6 +24,19 @@
     ease: 'power2.out'
   });
 
+  // Glitch text cycle — reused across pages (same keyframe as globals.css .glitch-cycle)
+  function glitchCycle(target, delay) {
+    const el = document.querySelector(target);
+    if (!el) return;
+    gsap.to({}, {
+      duration: 2,
+      repeat: -1,
+      delay,
+      onStart: function () { el.classList.add('glitch-cycle'); },
+      onRepeat: function () { el.classList.toggle('glitch-cycle'); }
+    });
+  }
+
   // ============================================================
   // 01 / Home
   // ============================================================
@@ -47,6 +60,19 @@
     gsap.from('.skill-chip', {
       opacity: 0, y: 10, duration: 0.26, stagger: 0.05, ease: 'power2.out', delay: 1.1
     });
+
+    // Glitch on the two heading lines (same behavior as index, shifted delay)
+    glitchCycle('.heading p:nth-of-type(1)', 0.6);
+    glitchCycle('.heading p:nth-of-type(2)', 1.6);
+
+    // Typewriter loop on profile values
+    typeProfileValues();
+
+    // Hover: profile-card scale + neon shadow; skill-chips scale
+    initAboutHovers();
+
+    // Border glow wave across skill-chips, left → right, repeating
+    initChipGlow();
   }
 
   // ============================================================
@@ -266,18 +292,7 @@
       delay: 0.35
     });
 
-    // ------------------------------------------------- Glitch cycle — name: glitch-cycle
-    function glitchCycle(target, delay) {
-      const el = document.querySelector(target);
-      if (!el) return;
-      gsap.to({}, {
-        duration: 2,
-        repeat: -1,
-        delay,
-        onStart: function () { el.classList.add('glitch-cycle'); },
-        onRepeat: function () { el.classList.toggle('glitch-cycle'); }
-      });
-    }
+    // Glitch cycle — headings (glitchCycle defined at outer scope)
     glitchCycle('.heading-1', 0);
     glitchCycle('.heading-2', 1);
 
@@ -394,6 +409,143 @@
       stagger: 0.04,
       ease: 'power2.out',
       delay: 1.25
+    });
+  }
+
+  // Typewriter loop on profile values — types all fields, holds 5s, backspaces all, repeats
+  function typeProfileValues() {
+    const fields = [
+      '.profile-value.name',
+      '.profile-value.github',
+      '.profile-value.focus',
+      '.profile-value.education'
+    ];
+    const TYPE_SPEED = 14;
+    const BS_SPEED  = 8;
+    const GAP       = 700;
+    const HOLD_ALL  = 5000;
+
+    // snapshot original text before anything is cleared
+    const targets = fields.map(function (sel) {
+      const el = document.querySelector(sel);
+      return el ? el.textContent : '';
+    });
+
+    function typeText(el, text, speed, onComplete) {
+      if (!el) { if (onComplete) onComplete(); return; }
+      el.textContent = '';
+      el.style.opacity = 1;
+      let i = 0;
+      function step() {
+        if (i < text.length) {
+          el.textContent += text.charAt(i);
+          i++;
+          setTimeout(step, speed);
+        } else if (onComplete) onComplete();
+      }
+      step();
+    }
+
+    function backspaceText(el, speed, onComplete) {
+      if (!el) { if (onComplete) onComplete(); return; }
+      let i = el.textContent.length;
+      function step() {
+        if (i > 0) {
+          el.textContent = el.textContent.slice(0, i - 1);
+          i--;
+          setTimeout(step, speed);
+        } else if (onComplete) onComplete();
+      }
+      step();
+    }
+
+    function typeAll(onComplete) {
+      let i = 0;
+      function next() {
+        if (i >= fields.length) { if (onComplete) onComplete(); return; }
+        const el = document.querySelector(fields[i]);
+        typeText(el, targets[i], TYPE_SPEED, function () {
+          i++;
+          setTimeout(next, GAP);
+        });
+      }
+      next();
+    }
+
+    function backspaceAll(onComplete) {
+      let i = fields.length - 1;
+      function next() {
+        if (i < 0) { if (onComplete) onComplete(); return; }
+        const el = document.querySelector(fields[i]);
+        backspaceText(el, BS_SPEED, function () {
+          i--;
+          setTimeout(next, GAP);
+        });
+      }
+      next();
+    }
+
+    function cycle() {
+      typeAll(function () {
+        setTimeout(function () {
+          backspaceAll(function () {
+            setTimeout(cycle, 1000);
+          });
+        }, HOLD_ALL);
+      });
+    }
+
+    setTimeout(cycle, 1300);
+  }
+
+  // Border glow wave across skill-chips, left → right, repeating
+  function initChipGlow() {
+    const chips = Array.from(document.querySelectorAll('.skill-chip'))
+      .sort(function (a, b) { return a.offsetLeft - b.offsetLeft; });
+
+    gsap.to(chips, {
+      borderColor: '#56f1e6',
+      boxShadow: '0 0 14px rgba(86, 241, 230, 0.7), 0 0 0 rgba(0,0,0,0)',
+      duration: 0.25,
+      ease: 'power2.out',
+      stagger: 0.12,
+      repeat: -1,
+      yoyo: true,
+      yoyoEase: 'power2.in'
+    });
+  }
+
+  // Hover effects: profile-card border glow; skill-chips scale
+  function initAboutHovers() {
+    // profile-card: border glow on hover (no scale)
+    const card = document.querySelector('.profile-card');
+    if (card) {
+      card.addEventListener('mouseenter', function () {
+        gsap.to(card, {
+          borderColor: '#56f1e6',
+          boxShadow: '0 0 14px rgba(86, 241, 230, 0.7), 0 0 0 rgba(0,0,0,0)',
+          duration: 0.2,
+          ease: 'power2.out'
+        });
+      });
+      card.addEventListener('mouseleave', function () {
+        gsap.to(card, {
+          borderColor: '#26313f',
+          boxShadow: 'none',
+          duration: 0.2,
+          ease: 'power2.out'
+        });
+      });
+    }
+
+    // skill-chips: scale bigger on hover
+    document.querySelectorAll('.skill-chip').forEach(function (chip) {
+      chip.addEventListener('mouseenter', function () {
+        gsap.to(chip, { scale: 1.06, duration: 0.18, ease: 'power2.out' });
+      });
+      chip.addEventListener('mouseleave', function () {
+        gsap.to(chip, { scale: 1, duration: 0.18, ease: 'power2.out' });
+      });
     });
   }
 

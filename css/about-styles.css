@@ -245,6 +245,16 @@
   background: #0e131d;
   border: 1px solid #26313f;
   overflow: hidden;
+  --shadow: 0;
+}
+.profile-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 22px rgba(86, 241, 230, 0.8), 0 0 4px rgba(234, 118, 210, 0.4);
+  opacity: var(--shadow);
+  pointer-events: none;
 }
 
 .profile-label {
@@ -268,6 +278,7 @@
   line-height: 1.4;
   color: #edf3fa;
   white-space: nowrap;
+  opacity: 0; /* start blank — typewriter fills them in */
 }
 
 .profile-card .profile-label.profile {

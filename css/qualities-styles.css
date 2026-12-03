@@ -280,7 +280,7 @@
   width: 254px;
   font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
-  font-size: 23px;
+  font-size: 24px;
   line-height: 0;
   color: #edf3fa;
   white-space: pre-wrap;
@@ -299,7 +299,7 @@
   font-family: "Inter", sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 0;
   color: #9caaba;
   white-space: pre-wrap;
@@ -317,7 +317,7 @@
   font-family: "IBM Plex Mono", monospace;
   font-weight: 400;
   font-style: normal;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.4;
   white-space: nowrap;
 }
