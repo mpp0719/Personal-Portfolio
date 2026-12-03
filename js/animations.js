@@ -124,6 +124,18 @@
     gsap.from('.project-card', {
       opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.5
     });
+
+    // Glitch on heading — "Built to solve something."
+    glitchCycle('.heading', 0.6);
+
+    // Module-box border glow wave left → right on card-1 (cyan)
+    initModuleGlow();
+
+    // Typewriter on card-2 lines — line by line, clear all, repeat
+    initCard2Typewriter();
+
+    // Service-line pop on card-3 — [1]→[4] appear, hold 2s, reverse [4]→[1], wait 1.5s, repeat
+    initServicePop();
   }
 
   // ============================================================
@@ -624,6 +636,147 @@
         gsap.to(inst, { color: '#edf3fa', duration: 0.2, ease: 'power2.out' });
       });
     });
+  }
+
+  // Module-box border glow wave left → right on card-1, cyan, loop
+  function initModuleGlow() {
+    const boxes = Array.from(document.querySelectorAll('.project-card-1 .module-box'))
+      .sort(function (a, b) { return a.offsetLeft - b.offsetLeft; });
+    if (!boxes.length) return;
+
+    const glow = {
+      borderColor: '#56f1e6',
+      boxShadow: '0 0 12px rgba(86, 241, 230, 0.8), 0 0 0 rgba(0,0,0,0)',
+      duration: 0.25,
+      ease: 'power2.out'
+    };
+    const unglow = {
+      borderColor: '#26313f',
+      boxShadow: 'none',
+      duration: 0.25,
+      ease: 'power2.in'
+    };
+
+    let i = 0;
+    function next() {
+      gsap.to(boxes[i], glow).eventCallback('onComplete', function () {
+        gsap.to(boxes[i], unglow).eventCallback('onComplete', function () {
+          i++;
+          if (i < boxes.length) {
+            next();
+          } else {
+            i = 0;
+            setTimeout(next, 800);
+          }
+        });
+      });
+    }
+    next();
+  }
+
+  // Typewriter on card-2 lines — line by line, clear all at once, repeat
+  function initCard2Typewriter() {
+    const lines = [
+      '.project-card-2 .exe-label',
+      '.project-card-2 .arrow-label',
+      '.project-card-2 .services-label'
+    ];
+    const targets = [];
+    lines.forEach(function (sel) {
+      const el = document.querySelector(sel);
+      targets.push(el ? el.textContent : '');
+    });
+    lines.forEach(function (sel) {
+      const el = document.querySelector(sel);
+      if (el) el.textContent = '';
+    });
+
+    const TYPE_SPEED = 20;
+    const LINE_GAP = 600;
+
+    function typeText(el, text, speed, onComplete) {
+      if (!el) { if (onComplete) onComplete(); return; }
+      let i = 0;
+      function step() {
+        if (i < text.length) {
+          el.textContent += text.charAt(i);
+          i++;
+          setTimeout(step, speed);
+        } else if (onComplete) onComplete();
+      }
+      step();
+    }
+
+    function typeLine(idx, onComplete) {
+      const el = document.querySelector(lines[idx]);
+      typeText(el, targets[idx], TYPE_SPEED, function () {
+        if (idx < lines.length - 1) {
+          setTimeout(function () { typeLine(idx + 1, onComplete); }, LINE_GAP);
+        } else if (onComplete) onComplete();
+      });
+    }
+
+    function cycle() {
+      typeLine(0, function () {
+        setTimeout(function () {
+          lines.forEach(function (sel) {
+            const el = document.querySelector(sel);
+            if (el) el.textContent = '';
+          });
+          setTimeout(cycle, 1200);
+        }, 1500);
+      });
+    }
+
+    cycle();
+  }
+
+  // Service-line pop on card-3 — [1]→[4] appear, hold 2s, reverse [4]→[1], wait 1.5s, repeat
+  function initServicePop() {
+    const lines = Array.from(document.querySelectorAll('.project-card-3 .service-line'));
+    if (!lines.length) return;
+
+    // Split each line into bracketed segments, wrap in spans
+    const items = [];
+    lines.forEach(function (line) {
+      const text = line.textContent;
+      line.textContent = '';
+      const parts = text.split(/(\[\d+\][^[]*)/g).filter(function (p) { return p.trim().length > 0; });
+      parts.forEach(function (part) {
+        const span = document.createElement('span');
+        span.className = 'service-item';
+        span.textContent = part;
+        span.style.opacity = 0;
+        line.appendChild(span);
+        items.push(span);
+      });
+    });
+
+    // order by the number inside brackets: [1], [2], [3], [4]
+    items.sort(function (a, b) {
+      var na = parseInt(a.textContent.match(/\[(\d+)\]/)[1], 10);
+      var nb = parseInt(b.textContent.match(/\[(\d+)\]/)[1], 10);
+      return na - nb;
+    });
+
+    const POP_DUR = 0.3;
+
+    function cycle() {
+      // appear [1]→[4]
+      items.forEach(function (item, idx) {
+        gsap.to(item, { opacity: 1, duration: POP_DUR, ease: 'power2.out', delay: idx * 0.25 });
+      });
+      // hold 2s, then disappear [4]→[1]
+      setTimeout(function () {
+        items.slice().reverse().forEach(function (item, idx) {
+          gsap.to(item, { opacity: 0, duration: POP_DUR, ease: 'power2.in', delay: idx * 0.25 });
+        });
+        // wait 1.5s after last disappear, repeat
+        setTimeout(cycle, items.length * 0.25 * 1000 + POP_DUR * 1000 + 1500);
+      }, items.length * 0.25 * 1000 + POP_DUR * 1000 + 2000);
+    }
+
+    cycle();
   }
 
   // Hover effects: profile-card border glow; skill-chips scale

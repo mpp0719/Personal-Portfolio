@@ -130,19 +130,7 @@
       });
     }
 
-    // Project repository links (projects.html)
-    const repoUrls = [
-      'https://github.com/mpp0719/TCM-Management-System',
-      'https://github.com/mpp0719/Computer-Retail-Outlet-Inventory-Monitoring-System-Object-Oriented-Refactored',
-      'https://github.com/ivankjy123/BITP-3123-Group-Project-Smart-Campus-Connect'
-    ];
-    document.querySelectorAll('.repo-link').forEach((el, i) => {
-      el.addEventListener('click', function(e) {
-        e.preventDefault();
-        window.open(repoUrls[i], '_blank', 'noopener,noreferrer');
-      });
-      el.style.cursor = 'pointer';
-    });
+    // Project repository links (projects.html) — handled natively via <a href> in HTML
 
     // Contact page external links
     document.querySelectorAll('.contact-card .icon-phone, .contact-card .icon-mail, .contact-card .icon-instagram').forEach(el => {
