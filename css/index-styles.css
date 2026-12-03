@@ -458,6 +458,90 @@
   white-space: nowrap;
 }
 
+/* Human block — same line positions as dev block, cleared before it types */
+.code-human {
+  position: absolute;
+  left: 27px;
+  top: 170px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+.code-ram {
+  position: absolute;
+  left: 27px;
+  top: 208px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  padding-left: 22px;
+}
+.code-cpu {
+  position: absolute;
+  left: 27px;
+  top: 246px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  padding-left: 22px;
+}
+.code-playlist {
+  position: absolute;
+  left: 27px;
+  top: 284px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  padding-left: 22px;
+}
+.code-hobby {
+  position: absolute;
+  left: 27px;
+  top: 322px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  padding-left: 22px;
+}
+.code-vibe {
+  position: absolute;
+  left: 27px;
+  top: 360px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  padding-left: 22px;
+}
+.code-close2 {
+  position: absolute;
+  left: 27px;
+  top: 398px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
 .terminal-cursor {
   position: absolute;
   left: 27px;
@@ -591,7 +675,7 @@
 
 /* ------------------------------------------------------- Cyberpunk hover */
 .nav-item {
-  transition: transform 0.12s ease, color 0.12s ease, text-shadow 0.12s ease;
+  transition: transform 0.08s ease, color 0.08s ease, text-shadow 0.08s ease;
 }
 .nav-item:hover {
   transform: translateY(-2px);
@@ -605,7 +689,7 @@
 /* Headings glitch on hover */
 .heading-1,
 .heading-2 {
-  transition: text-shadow 0.1s ease;
+  transition: text-shadow 0.06s ease;
 }
 .heading-1.glitch-hover:hover,
 .heading-2.glitch-hover:hover {
@@ -614,7 +698,7 @@
 
 /* Buttons */
 .btn-explore {
-  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.08s ease;
 }
 .btn-explore:hover {
   transform: translateY(-2px) scale(1.02);
@@ -622,7 +706,7 @@
   box-shadow: 0 0 18px rgba(86, 241, 230, 0.7);
 }
 .btn-about {
-  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+  transition: transform 0.08s ease, border-color 0.08s ease, box-shadow 0.08s ease;
 }
 .btn-about:hover {
   transform: translateY(-2px) scale(1.01);
@@ -632,17 +716,23 @@
 
 /* Stat cards */
 .stat-card {
-  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
 }
 .stat-card:hover {
-  transform: translateY(-4px);
   border-color: var(--cyber-teal);
   box-shadow: 0 0 20px rgba(86, 241, 230, 0.55);
 }
 
+/* All stat cards sit on the same line — no translate */
+.stat-projects,
+.stat-skills,
+.stat-gh {
+  top: 543px;
+}
+
 /* Terminal card */
 .terminal-card {
-  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  transition: transform 0.08s ease, border-color 0.08s ease, box-shadow 0.08s ease;
 }
 .terminal-card:hover {
   transform: translateY(-3px);
@@ -652,7 +742,7 @@
 
 /* Footer next */
 .footer-next {
-  transition: transform 0.12s ease, text-shadow 0.12s ease;
+  transition: transform 0.08s ease, text-shadow 0.08s ease;
 }
 .footer-next:hover {
   transform: translateY(-2px);
