@@ -1,0 +1,505 @@
+/* ==========================================================================
+   07 / Contact — contact page
+   Pixel-perfect recreation of Figma design (node 1:415, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+  background: #10272b;
+}
+
+.nav-item.contact .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.contact .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 116px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 99px;
+  width: 401px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.heading p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.subtext {
+  position: absolute;
+  left: 64px;
+  top: 465px;
+  width: 350px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.subtext p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ------------------------------------------------------- Contact info cards (right side) */
+.contact-card {
+  position: absolute;
+  left: 883px;
+  width: 493px;
+  height: 116px;
+  background: #102127;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.contact-card .card-label {
+  position: absolute;
+  left: 27px;
+  top: 23px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.contact-card .card-value {
+  position: absolute;
+  left: 27px;
+  top: 58px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/* Phone card (top) - teal accent */
+.contact-card.phone {
+  top: 67px;
+}
+.contact-card.phone .card-label { color: #56f1e6; }
+.contact-card.phone .card-value { color: #56f1e6; }
+
+/* Email card (middle) - pink accent */
+.contact-card.email {
+  top: 243px;
+}
+.contact-card.email .card-label { color: #ea76e2; }
+.contact-card.email .card-value { color: #ea76e2; }
+
+/* Instagram card (bottom) - green accent */
+.contact-card.instagram {
+  top: 419px;
+}
+.contact-card.instagram .card-label { color: #d5f596; }
+.contact-card.instagram .card-value { color: #d5f596; }
+
+/* ------------------------------------------------------- Divider and note */
+.contact-divider {
+  position: absolute;
+  left: 64px;
+  top: 630px;
+  width: 1312px;
+  height: 2px;
+  background: #26313f;
+}
+
+.contact-note {
+  position: absolute;
+  left: 720px;
+  top: 665px;
+  width: 458px;
+  transform: translateX(-50%);
+  text-align: center;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+  height: 23px;
+}
+
+/* ------------------------------------------------------- Contact form */
+.contact-form {
+  position: absolute;
+  left: 461px;
+  top: 67px;
+  width: 378px;
+  height: 482px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.contact-form .form-title {
+  position: absolute;
+  left: 27px;
+  top: 23px;
+  width: 184px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #56f1e6;
+  white-space: pre;
+}
+
+.contact-form .form-label {
+  position: absolute;
+  left: 27px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #9caaba;
+  white-space: pre;
+}
+
+.contact-form .form-label .required {
+  color: #ff383c;
+}
+
+.contact-form .form-label-sender { top: 56px; }
+.contact-form .form-label-email { top: 125px; }
+.contact-form .form-label-type { top: 194px; }
+.contact-form .form-label-message { top: 264px; }
+
+.contact-form .form-input {
+  position: absolute;
+  left: 22px;
+  width: 322px;
+  background: #102127;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.contact-form .form-input input,
+.contact-form .form-input select,
+.contact-form .form-input textarea {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #9caaba;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 16px;
+  padding: 6px 0 6px 13px;
+}
+
+.contact-form .form-input input::placeholder,
+.contact-form .form-input textarea::placeholder {
+  color: #9caaba;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.contact-form .form-input select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.contact-form .input-name { top: 77px; height: 31px; }
+.contact-form .input-email { top: 147px; height: 31px; }
+.contact-form .input-type { top: 216px; height: 31px; }
+.contact-form .input-message { top: 286px; height: 131px; }
+
+.contact-form .submit-btn {
+  position: absolute;
+  left: 139px;
+  top: 438px;
+  width: 98px;
+  height: 31px;
+  background: #102127;
+  border: 1px solid #26313f;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.contact-form .submit-btn .btn-text {
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  transform: translateX(-50%);
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #56f1e6;
+  white-space: pre;
+}
+
+/* Dropdown arrow indicator */
+.contact-form .input-type {
+  position: relative;
+}
+
+.contact-form .input-type::after {
+  content: "";
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid #9caaba;
+  pointer-events: none;
+}
+
+/* Contact card icons */
+.contact-card .icon-phone,
+.contact-card .icon-mail,
+.contact-card .icon-instagram {
+  position: absolute;
+  left: 422px;
+  top: 42px;
+  width: 32px;
+  height: 32px;
+  pointer-events: none;
+}
+
+.contact-card .icon-phone svg,
+.contact-card .icon-mail svg,
+.contact-card .icon-instagram svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-back {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  cursor: pointer;
+}
