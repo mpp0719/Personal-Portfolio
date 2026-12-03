@@ -588,3 +588,73 @@
   white-space: pre;
   cursor: pointer;
 }
+
+/* ------------------------------------------------------- Cyberpunk hover */
+.nav-item {
+  transition: transform 0.12s ease, color 0.12s ease, text-shadow 0.12s ease;
+}
+.nav-item:hover {
+  transform: translateY(-2px);
+  color: var(--cyber-teal);
+  text-shadow: 0 0 10px rgba(86, 241, 230, 0.6);
+}
+.nav-item.active:hover {
+  color: var(--cyber-teal);
+}
+
+/* Headings glitch on hover */
+.heading-1,
+.heading-2 {
+  transition: text-shadow 0.1s ease;
+}
+.heading-1.glitch-hover:hover,
+.heading-2.glitch-hover:hover {
+  animation: glitch-text 0.28s steps(2, end) infinite;
+}
+
+/* Buttons */
+.btn-explore {
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+.btn-explore:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.15);
+  box-shadow: 0 0 18px rgba(86, 241, 230, 0.7);
+}
+.btn-about {
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+.btn-about:hover {
+  transform: translateY(-2px) scale(1.01);
+  border-color: var(--cyber-pink);
+  box-shadow: 0 0 14px rgba(234, 118, 210, 0.5);
+}
+
+/* Stat cards */
+.stat-card {
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyber-teal);
+  box-shadow: 0 0 20px rgba(86, 241, 230, 0.55);
+}
+
+/* Terminal card */
+.terminal-card {
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.terminal-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyber-pink);
+  box-shadow: 0 0 20px rgba(234, 118, 210, 0.5);
+}
+
+/* Footer next */
+.footer-next {
+  transition: transform 0.12s ease, text-shadow 0.12s ease;
+}
+.footer-next:hover {
+  transform: translateY(-2px);
+  text-shadow: 0 0 10px rgba(86, 241, 230, 0.7);
+}

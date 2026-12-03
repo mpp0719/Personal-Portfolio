@@ -7,7 +7,6 @@
   console.log('[animations.js] loaded');
 
   // NOTE: prefers-reduced-motion intentionally ignored — animations always run.
-  // This overrides a browser accessibility setting. Use with caution.
 
   function initHomeAnimations() {
     console.log('[animations.js] initHomeAnimations');
@@ -19,19 +18,28 @@
 
     gsap.registerPlugin(ScrollTrigger);
 
-    // Terminal cursor blink
+    // ------------------------------------------------- Page entrance
+    gsap.from('.page', {
+      opacity: 0,
+      y: 14,
+      scale: 0.995,
+      duration: 0.26,
+      ease: 'power2.out'
+    });
+
+    // ------------------------------------------------- Terminal cursor blink
     const cursor = document.querySelector('.terminal-cursor');
     if (cursor) {
       gsap.to(cursor, {
         opacity: 0,
-        duration: 0.53,
+        duration: 0.34,
         repeat: -1,
         yoyo: true,
         ease: 'none'
       });
     }
 
-    // Terminal typing
+    // ------------------------------------------------- Terminal typing
     const terminalLines = [
       { selector: '.whoami', text: '> whoami', delay: 0 },
       { selector: '.handle', text: 'MUN_PIN_PIN', delay: 1200 },
@@ -68,23 +76,38 @@
       type();
     }
 
-    // Hero headings staggered fade-up
+    // ------------------------------------------------- Hero headings staggered fade-up + glitch class
     gsap.from('.heading-1, .heading-2', {
       opacity: 0,
       y: 20,
-      duration: 0.6,
-      stagger: 0.1,
-      ease: 'power1.out',
-      delay: 2.5
+      duration: 0.34,
+      stagger: 0.08,
+      ease: 'power2.out',
+      delay: 2.2,
+      onComplete: function () {
+        document.querySelectorAll('.heading-1, .heading-2').forEach(function (el) {
+          el.classList.add('glitch-hover');
+        });
+      }
     });
 
-    // Bio text fade-up on scroll
+    // Neon sweep across headings after they land
+    gsap.to('.heading-1, .heading-2', {
+      duration: 1.0,
+      repeat: -1,
+      yoyo: true,
+      ease: 'sine.inOut',
+      filter: 'drop-shadow(0 0 6px rgba(86,241,230,0.35)) drop-shadow(0 0 6px rgba(234,118,210,0.25))',
+      delay: 2.6
+    });
+
+    // ------------------------------------------------- Bio text fade-up on scroll
     gsap.from('.bio p', {
       opacity: 0,
       y: 20,
-      duration: 0.35,
-      stagger: 0.08,
-      ease: 'power1.out',
+      duration: 0.26,
+      stagger: 0.06,
+      ease: 'power2.out',
       scrollTrigger: {
         trigger: '.bio',
         start: 'top 90%',
@@ -92,13 +115,13 @@
       }
     });
 
-    // Stat cards staggered scale-in on scroll
+    // ------------------------------------------------- Stat cards staggered scale-in on scroll + neon hover
     gsap.from('.stat-card', {
       opacity: 0,
       scale: 0.9,
       y: 24,
-      duration: 0.5,
-      stagger: 0.08,
+      duration: 0.34,
+      stagger: 0.07,
       ease: 'power2.out',
       scrollTrigger: {
         trigger: '.stat-card',
@@ -107,52 +130,82 @@
       }
     });
 
-    // Nav items fade-in
+    document.querySelectorAll('.stat-card').forEach(function (card) {
+      card.addEventListener('mouseenter', function () {
+        gsap.to(card, {
+          borderColor: '#56f1e6',
+          boxShadow: '0 0 20px rgba(86,241,230,0.55)',
+          y: -4,
+          duration: 0.15,
+          ease: 'power2.out'
+        });
+      });
+      card.addEventListener('mouseleave', function () {
+        gsap.to(card, {
+          borderColor: '#26313f',
+          boxShadow: 'none',
+          y: 0,
+          duration: 0.15,
+          ease: 'power2.out'
+        });
+      });
+    });
+
+    // ------------------------------------------------- Nav items fade-in
     gsap.from('.nav-item', {
       opacity: 0,
       y: -10,
-      duration: 0.4,
-      stagger: 0.05,
-      ease: 'power1.out',
-      delay: 0.2
+      duration: 0.3,
+      stagger: 0.04,
+      ease: 'power2.out',
+      delay: 0.12
     });
 
-    // Kicker
+    // ------------------------------------------------- Kicker
     gsap.from('.kicker', {
       opacity: 0,
       x: -20,
-      duration: 0.5,
-      ease: 'power1.out',
-      delay: 0.3
+      duration: 0.34,
+      ease: 'power2.out',
+      delay: 0.22
     });
 
-    // Buttons
+    // ------------------------------------------------- Buttons fade-in + neon pulse on primary
     gsap.from('.btn-explore, .btn-about', {
       opacity: 0,
       y: 20,
-      duration: 0.5,
-      stagger: 0.1,
-      ease: 'power1.out',
-      delay: 1.0
+      duration: 0.34,
+      stagger: 0.08,
+      ease: 'power2.out',
+      delay: 0.8
     });
 
-    // Terminal card
-    gsap.from('.terminal-card', {
-      opacity: 0,
-      x: 50,
-      duration: 0.6,
-      ease: 'power2.out',
+    gsap.to('.btn-explore', {
+      boxShadow: '0 0 22px rgba(86,241,230,0.8), 0 0 4px rgba(234,118,210,0.4)',
+      duration: 0.9,
+      repeat: -1,
+      yoyo: true,
+      ease: 'sine.inOut',
       delay: 1.2
     });
 
-    // Lang / fw labels + values
+    // ------------------------------------------------- Terminal card
+    gsap.from('.terminal-card', {
+      opacity: 0,
+      x: 50,
+      duration: 0.44,
+      ease: 'power2.out',
+      delay: 1.0
+    });
+
+    // ------------------------------------------------- Lang / fw labels + values
     gsap.from('.lang-label, .fw-label, .lang-value, .fw-value', {
       opacity: 0,
       x: -20,
-      duration: 0.4,
-      stagger: 0.05,
-      ease: 'power1.out',
-      delay: 1.5
+      duration: 0.3,
+      stagger: 0.04,
+      ease: 'power2.out',
+      delay: 1.25
     });
   }
 

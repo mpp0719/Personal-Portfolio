@@ -5,7 +5,7 @@
   'use strict';
 
   // ==========================================================================
-  // Navigation - Page linking
+  // Navigation - Page linking + cyberpunk page exit
   // ==========================================================================
 
   const navLinks = {
@@ -18,13 +18,33 @@
     'Contact': 'contact.html'
   };
 
+  // Exit-then-navigate: play page-exit on .page, then change location.
+  // GSAP only exists on index.html; other pages fall back to instant nav.
+  function navigateTo(href) {
+    const page = document.querySelector('.page');
+    if (typeof gsap !== 'undefined' && page) {
+      gsap.to(page, {
+        opacity: 0,
+        y: 10,
+        scale: 0.97,
+        duration: 0.16,
+        ease: 'power2.in',
+        onComplete: function () {
+          window.location.href = href;
+        }
+      });
+    } else {
+      window.location.href = href;
+    }
+  }
+
   function initNavigation() {
     document.querySelectorAll('.nav-item').forEach(item => {
       item.addEventListener('click', function(e) {
         e.preventDefault();
         const label = this.querySelector('.nav-label')?.textContent?.trim();
         if (label && navLinks[label]) {
-          window.location.href = navLinks[label];
+          navigateTo(navLinks[label]);
         }
       });
 
@@ -60,10 +80,10 @@
           const current = window.location.pathname.split('/').pop() || 'index.html';
           const idx = pages.indexOf(current);
           if (idx >= 0 && idx < pages.length - 1) {
-            window.location.href = pages[idx + 1];
+            navigateTo(pages[idx + 1]);
           }
         } else if (text.includes('Back to home')) {
-          window.location.href = 'index.html';
+          navigateTo('index.html');
         }
       });
     });
@@ -100,13 +120,13 @@
     const btnExplore = document.querySelector('.btn-explore');
     if (btnExplore) {
       btnExplore.addEventListener('click', () => {
-        window.location.href = 'projects.html';
+        navigateTo('projects.html');
       });
     }
     const btnAbout = document.querySelector('.btn-about');
     if (btnAbout) {
       btnAbout.addEventListener('click', () => {
-        window.location.href = 'about.html';
+        navigateTo('about.html');
       });
     }
 
