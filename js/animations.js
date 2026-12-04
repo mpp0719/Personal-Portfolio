@@ -142,12 +142,22 @@
   // 05 / Qualities — fade page, quality cards slide-up stagger
   // ============================================================
   if (pageName.indexOf('05 / Personal qualities') !== -1) {
-    gsap.from('.heading, .kicker, .subtext p, .principle-label, .principle-quote', {
+    gsap.from('.heading, .kicker, .subtext p, .principle-label', {
       opacity: 0, y: 12, duration: 0.26, stagger: 0.06, ease: 'power2.out', delay: 0.3
     });
     gsap.from('.quality-card', {
       opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.6
     });
+
+    // Glitch on heading lines — new delays
+    glitchCycle('.heading p:nth-of-type(1)', 0.5);
+    glitchCycle('.heading p:nth-of-type(2)', 1.5);
+
+    // Flip-down cards — click to flip up / down
+    initCardFlip();
+
+    // Principle story — make it work → break it → repair → continue
+    initPrincipleStory();
   }
 
   // ============================================================
@@ -815,3 +825,106 @@
 
   // DOM is already ready since this script sits at the bottom of <body>
 })();
+
+  // Flip-down quality cards — click toggles flip up / down
+  function initCardFlip() {
+    document.querySelectorAll('.quality-card').forEach(function (card) {
+      card.dataset.flipped = 'down';
+      gsap.set(card, { rotationX: 180 });
+      card.addEventListener('click', function () {
+        const isDown = card.dataset.flipped === 'down';
+        gsap.to(card, {
+          rotationX: isDown ? 0 : 180,
+          duration: 0.6,
+          ease: 'power2.inOut'
+        });
+        card.dataset.flipped = isDown ? 'up' : 'down';
+      });
+    });
+  }
+
+  // Principle story: make it work → break it (shatter) → s5 slide in → repair → continue → fade out → repeat
+  function initPrincipleStory() {
+    const s1 = document.querySelector('.s1');
+    const s2 = document.querySelector('.s2');
+    const s5 = document.querySelector('.s5');
+    const s3 = document.querySelector('.s3');
+    const s4 = document.querySelector('.s4');
+
+    function reset() {
+      s1.textContent = '“Make it work.';
+      s2.textContent = 'If it works, break it.';
+      s5.textContent = 'If it works, break it.';
+      s3.textContent = 'Make it work again, but better.';
+      s4.textContent = 'Continue.”';
+      gsap.set([s1, s2, s3, s4], { opacity: 0 });
+      // Position s5 absolutely on top of s2, offset left for slide-in
+      const quoteRect = document.querySelector('.principle-quote').getBoundingClientRect();
+      const s2Rect = s2.getBoundingClientRect();
+      gsap.set(s5, {
+        position: 'absolute',
+        left: s2Rect.left - quoteRect.left,
+        top: s2Rect.top - quoteRect.top,
+        x: -50,
+        opacity: 0
+      });
+    }
+
+    function splitChars(el) {
+      const text = el.textContent;
+      el.textContent = '';
+      const chars = [];
+      for (let i = 0; i < text.length; i++) {
+        const span = document.createElement('span');
+        span.textContent = text[i];
+        span.style.display = 'inline-block';
+        el.appendChild(span);
+        chars.push(span);
+      }
+      return chars;
+    }
+
+    function play() {
+      reset();
+      const s2Chars = splitChars(s2);
+      const s3Chars = splitChars(s3);
+      gsap.set(s3Chars, {
+        x: () => Math.random() * 200 - 100,
+        y: () => Math.random() * 200 - 100,
+        rotation: () => Math.random() * 360 - 180,
+        opacity: 0
+      });
+      gsap.set(s3, { opacity: 1 });
+
+      // Measure s5 width so its right edge can touch s2's left edge
+      const s5Width = s5.offsetWidth;
+
+      gsap.timeline()
+        .to(s1, { opacity: 1, scale: 1.05, duration: 0.3, ease: 'power2.out' })      // success pop
+        .to(s1, { scale: 1, duration: 0.2, ease: 'power2.in' }, '+=0.1')
+        .to(s2, { opacity: 1, duration: 0.3, ease: 'power2.out' }, '+=0.3')           // s2 appears
+        .to(s2Chars, {                                                                 // s2 shatters right after fade in
+          x: () => Math.random() * 300 - 150,
+          y: () => Math.random() * 300 - 150,
+          rotation: () => Math.random() * 720 - 360,
+          opacity: 0,
+          duration: 0.6,
+          ease: 'power2.in',
+          stagger: 0.05
+        }, '+=0.5')
+        .set(s5, { x: -s5Width - 50, opacity: 1 }, '<')            // s5 starts at same time as s2
+        .to(s5, { x: 0, duration: 2, delay: 0.1, ease: 'power2.out' }, '<')                 // s5 slides into s2: 1s delay, 2s duration
+        .to(s3Chars, {                                                                 // repair / lego back
+          x: 0, y: 0, rotation: 0, opacity: 1,
+          duration: 0.8,
+          ease: 'power2.out',
+          stagger: 0.03
+        }, '+=0.3')
+        .to(s4, { opacity: 1, duration: 0.3, ease: 'power2.out' }, '+=0.3')           // continue
+        .add(function () {}, '+=3')                                                    // hold
+        .to([s1, s3, s4, s5], { opacity: 0, duration: 0.4, ease: 'power2.in' }, '+=1.5') // fade out (s2 already shattered)
+        .eventCallback('onComplete', function () { setTimeout(play, 1500); });         // wait then repeat
+    }
+
+    play();
+  }

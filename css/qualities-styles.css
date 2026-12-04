@@ -157,6 +157,7 @@
   width: 1440px;
   height: 718px;
   overflow: hidden;
+  perspective: 1000px;
 }
 
 .kicker {
@@ -250,6 +251,11 @@
   line-height: 1.4;
 }
 
+/* Principle segments start hidden — story reveals them one by one */
+.principle-segment {
+  opacity: 0;
+}
+
 /* ------------------------------------------------------- Quality cards */
 .quality-card {
   position: absolute;
@@ -259,6 +265,8 @@
   background: #0e131d;
   border: 1px solid #26313f;
   overflow: hidden;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
 }
 
 .quality-card .number {

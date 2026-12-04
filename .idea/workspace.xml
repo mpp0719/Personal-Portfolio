@@ -4,92 +4,132 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect.">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: projects.html animation. each project card uses different animations.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/qualities-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/qualities-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="47" />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mpp0719&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mpp0719/Personal-Portfolio.git&quot;,
+    &quot;accountId&quot;: &quot;e86253c9-dcd5-4982-8de7-20c84f4926d1&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1038502084307245" />
-      <entry key="MS500" value="2.0524308276281222" />
-      <entry key="S2" value="4.53120662497387" />
-      <entry key="S5" value="9.36760320392263" />
-      <entry key="S10" value="17.433455742758696" />
-      <entry key="S30" value="36.23752421536719" />
-      <entry key="S60" value="46.62512111685184" />
-      <entry key="M2" value="53.79293726809263" />
-      <entry key="M5" value="60.515960462618736" />
-      <entry key="M10" value="69.383274757236" />
-      <entry key="M15" value="77.41869149204513" />
-      <entry key="M30" value="93.10249393323458" />
-      <entry key="H1" value="106.4158634407814" />
-      <entry key="H2" value="115.24703151533726" />
-      <entry key="H4" value="120.35644849013754" />
-      <entry key="D1" value="125.01977448965884" />
-      <entry key="W1" value="125.85896209164602" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0006382838555725" />
+      <entry key="S2" value="1.4951968127825523" />
+      <entry key="S5" value="4.2177703501562025" />
+      <entry key="S10" value="7.836821915119088" />
+      <entry key="S30" value="12.906312677224824" />
+      <entry key="S60" value="14.80093554515771" />
+      <entry key="M2" value="16.9770779222252" />
+      <entry key="M5" value="29.451808395608023" />
+      <entry key="M10" value="48.82791207636354" />
+      <entry key="M15" value="63.1190102871802" />
+      <entry key="M30" value="88.9028857041938" />
+      <entry key="H1" value="110.53078613843958" />
+      <entry key="H2" value="125.04789840491667" />
+      <entry key="H4" value="133.53746898095974" />
+      <entry key="D1" value="141.34981345906309" />
+      <entry key="W1" value="142.76239162119447" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="3.40660066557189E-51" />
+      <entry key="MS500" value="8.062398224783377E-11" />
+      <entry key="S2" value="0.0029965122767524454" />
+      <entry key="S5" value="0.09786928703206792" />
+      <entry key="S10" value="0.31284067355775186" />
+      <entry key="S30" value="0.678850909342539" />
+      <entry key="S60" value="0.8239240919784656" />
+      <entry key="M2" value="0.9077026451313588" />
+      <entry key="M5" value="0.9620052461621506" />
+      <entry key="M10" value="0.9808186612020342" />
+      <entry key="M15" value="0.9871712079265659" />
+      <entry key="M30" value="0.9935648986989053" />
+      <entry key="H1" value="0.99677725631101" />
+      <entry key="H2" value="0.998387327799692" />
+      <entry key="H4" value="0.9991933385484975" />
+      <entry key="D1" value="0.9998655112147735" />
+      <entry key="W1" value="0.9999807862089227" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0655566321260255" />
-      <entry key="MS500" value="2.0373114486365327" />
-      <entry key="S2" value="4.522954962589143" />
-      <entry key="S5" value="9.36012300631658" />
-      <entry key="S10" value="17.419529092862565" />
-      <entry key="S30" value="36.209350998993585" />
-      <entry key="S60" value="46.59978078932448" />
-      <entry key="M2" value="53.775082031282736" />
-      <entry key="M5" value="60.5067776331305" />
-      <entry key="M10" value="69.37768624126683" />
-      <entry key="M15" value="77.41440277733153" />
-      <entry key="M30" value="93.0998212090235" />
-      <entry key="H1" value="106.41431167373842" />
-      <entry key="H2" value="115.24618608236067" />
-      <entry key="H4" value="120.35600596197911" />
-      <entry key="D1" value="125.0196977518298" />
-      <entry key="W1" value="125.85895105283362" />
+      <entry key="MS100" value="4.487746296324485E-17" />
+      <entry key="MS500" value="8.008210310252027E-4" />
+      <entry key="S2" value="0.6037225826172041" />
+      <entry key="S5" value="3.682897861681108" />
+      <entry key="S10" value="7.725703999172937" />
+      <entry key="S30" value="13.402521663348056" />
+      <entry key="S60" value="15.526475606867605" />
+      <entry key="M2" value="17.83326488234461" />
+      <entry key="M5" value="30.390900884702386" />
+      <entry key="M10" value="49.795587279467284" />
+      <entry key="M15" value="64.09655836055558" />
+      <entry key="M30" value="89.89084486428267" />
+      <entry key="H1" value="111.52442688402813" />
+      <entry key="H2" value="126.04460633773353" />
+      <entry key="H4" value="134.53579033245643" />
+      <entry key="D1" value="142.34952871113074" />
+      <entry key="W1" value="143.7623508148826" />
     </decayedShown>
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MzhmOu12qsTeV3DL9LUhW701YO" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;git-widget-placeholder&quot;: &quot;feature/home-page&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.qualities.html.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feature/home-page",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task id="LOCAL-00001" summary="feat: page transition effect, with layout entry effect.">
       <option name="closed" value="true" />
@@ -123,14 +163,35 @@
       <option name="project" value="LOCAL" />
       <updated>1796335669324</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="feat: projects.html animation. each project card uses different animations.">
+      <option name="closed" value="true" />
+      <created>1796336326849</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796336326849</updated>
+    </task>
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: projects.html animation. each project card uses different animations." />
+      <created>1796359468320</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796359468320</updated>
+      <workItem from="1796359473578" duration="4326000" />
+      <workItem from="1796379611904" duration="3134000" />
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="feat: page transition effect, with layout entry effect." />
     <MESSAGE value="feat: about.html animations. skill-chips border glow left to right. typewriter profile info." />
     <MESSAGE value="fix: color issue and delay." />
     <MESSAGE value="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect." />
+    <MESSAGE value="feat: projects.html animation. each project card uses different animations." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: projects.html animation. each project card uses different animations." />
   </component>
 </project>
