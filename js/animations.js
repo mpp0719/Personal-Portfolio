@@ -927,6 +927,7 @@
     card.appendChild(graph);
     const cells = Array.from(document.querySelectorAll('.contrib-cell'));
     card.addEventListener('mouseenter', function () {
+      gsap.killTweensOf(cells);
       gsap.to(cells, {
         backgroundColor: () => {
           const tiers = ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353'];
@@ -934,11 +935,13 @@
         },
         duration: 0.15,
         ease: 'power2.out',
-        stagger: { each: 0.02, from: 'random' }
+        stagger: { each: 0.02, from: 'random' },
+        overwrite: true
       });
     });
     card.addEventListener('mouseleave', function () {
-      gsap.to(cells, { backgroundColor: '#07090e', duration: 0.15, ease: 'power2.in', stagger: 0.01 });
+      gsap.killTweensOf(cells);
+      gsap.to(cells, { backgroundColor: '#07090e', duration: 0.15, ease: 'power2.in', stagger: 0.01, overwrite: true });
     });
   }
 

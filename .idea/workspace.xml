@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: qualities.html qualities card flipping issues.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/personal-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/personal-styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: personal.html animations. gh contribution mock, eq bar, story ring.">
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,61 +36,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1158235077362963" />
-      <entry key="MS500" value="1.6500882360714206" />
-      <entry key="S2" value="2.3082404793257876" />
-      <entry key="S5" value="4.397095221045387" />
-      <entry key="S10" value="7.515718111083393" />
-      <entry key="S30" value="13.449378634395948" />
-      <entry key="S60" value="16.232105787876755" />
-      <entry key="M2" value="17.973920381539422" />
-      <entry key="M5" value="19.59008434336711" />
-      <entry key="M10" value="22.17739811897791" />
-      <entry key="M15" value="24.98468021969397" />
-      <entry key="M30" value="36.89501225830386" />
-      <entry key="H1" value="68.9251466032983" />
-      <entry key="H2" value="115.07605589748812" />
-      <entry key="H4" value="156.17509775649646" />
-      <entry key="D1" value="205.84717063369516" />
-      <entry key="W1" value="216.2120321380877" />
+      <entry key="MS100" value="1.0065312491453227" />
+      <entry key="MS500" value="1.5023172932830438" />
+      <entry key="S2" value="3.910930065642099" />
+      <entry key="S5" value="7.279961869774" />
+      <entry key="S10" value="10.69651469650519" />
+      <entry key="S30" value="16.587784587408755" />
+      <entry key="S60" value="19.31873359982289" />
+      <entry key="M2" value="21.2463854762382" />
+      <entry key="M5" value="25.59730730418962" />
+      <entry key="M10" value="31.855494130349634" />
+      <entry key="M15" value="36.692273594192066" />
+      <entry key="M30" value="50.45144567568003" />
+      <entry key="H1" value="82.53585421279253" />
+      <entry key="H2" value="129.97945473692204" />
+      <entry key="H4" value="173.58802056505388" />
+      <entry key="D1" value="227.60218623931385" />
+      <entry key="W1" value="239.0247594963744" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.220358914436823E-137" />
-      <entry key="MS500" value="5.540386630447993E-28" />
-      <entry key="S2" value="1.534210738302792E-7" />
-      <entry key="S5" value="0.0018808493322939486" />
-      <entry key="S10" value="0.04336875986575989" />
-      <entry key="S30" value="0.3513384393933137" />
-      <entry key="S60" value="0.5927380866734593" />
-      <entry key="M2" value="0.769894854297299" />
-      <entry key="M5" value="0.900684272091105" />
-      <entry key="M10" value="0.9492035410425438" />
-      <entry key="M15" value="0.9686773189414088" />
-      <entry key="M30" value="1.0369700112322198" />
-      <entry key="H1" value="1.2242425084299358" />
-      <entry key="H2" value="1.4782703768102585" />
-      <entry key="H4" value="1.69253122601137" />
-      <entry key="D1" value="1.9407324198070268" />
-      <entry key="W1" value="1.9913126742863663" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.393283138719371E-121" />
+      <entry key="S5" value="7.196406339177958E-49" />
+      <entry key="S10" value="8.483163524993464E-25" />
+      <entry key="S30" value="9.46642386214661E-9" />
+      <entry key="S60" value="9.729554903563985E-5" />
+      <entry key="M2" value="0.009863850619085826" />
+      <entry key="M5" value="0.15762264353850364" />
+      <entry key="M10" value="0.3970839776475735" />
+      <entry key="M15" value="0.5418276208360017" />
+      <entry key="M30" value="0.7755453559453052" />
+      <entry key="H1" value="1.0587366749224394" />
+      <entry key="H2" value="1.3747196020236725" />
+      <entry key="H4" value="1.6321753530854965" />
+      <entry key="D1" value="1.9290227448307233" />
+      <entry key="W1" value="1.9895918110045743" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8668126510604158" />
-      <entry key="MS500" value="1.447867948263993" />
-      <entry key="S2" value="2.222600092131435" />
-      <entry key="S5" value="4.316926684373164" />
-      <entry key="S10" value="7.464487297310448" />
-      <entry key="S30" value="13.723848669053178" />
-      <entry key="S60" value="16.77396782062648" />
-      <entry key="M2" value="18.71425530857682" />
-      <entry key="M5" value="20.477477602791986" />
-      <entry key="M10" value="23.11895437327018" />
-      <entry key="M15" value="25.947605529835315" />
-      <entry key="M30" value="37.928081953734655" />
-      <entry key="H1" value="70.14637997882245" />
-      <entry key="H2" value="116.55213991883933" />
-      <entry key="H4" value="157.86624767821306" />
-      <entry key="D1" value="207.78761662587158" />
-      <entry key="W1" value="218.20330224533183" />
+      <entry key="MS100" value="0.9589031910454363" />
+      <entry key="MS500" value="1.4885519050019378" />
+      <entry key="S2" value="3.9026498920865382" />
+      <entry key="S5" value="7.269017597359" />
+      <entry key="S10" value="10.67012026635928" />
+      <entry key="S30" value="16.553234921342057" />
+      <entry key="S60" value="19.294076693840605" />
+      <entry key="M2" value="21.24103828581853" />
+      <entry key="M5" value="25.74598636420866" />
+      <entry key="M10" value="32.24594727099715" />
+      <entry key="M15" value="37.22856802763108" />
+      <entry key="M30" value="51.222901919503784" />
+      <entry key="H1" value="83.5913989419086" />
+      <entry key="H2" value="131.35184542672394" />
+      <entry key="H4" value="175.21871579221715" />
+      <entry key="D1" value="229.53089957354635" />
+      <entry key="W1" value="241.01430524618826" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -178,7 +175,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
-      <workItem from="1796379611904" duration="9052000" />
+      <workItem from="1796379611904" duration="9397000" />
     </task>
     <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
       <option name="closed" value="true" />
@@ -196,7 +193,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796401554775</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="feat: personal.html animations. gh contribution mock, eq bar, story ring.">
+      <option name="closed" value="true" />
+      <created>1796407834816</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796407834816</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -210,6 +215,7 @@
     <MESSAGE value="feat: projects.html animation. each project card uses different animations." />
     <MESSAGE value="feat: qualities.html text animation effect." />
     <MESSAGE value="fix: qualities.html qualities card flipping issues." />
-    <option name="LAST_COMMIT_MESSAGE" value="fix: qualities.html qualities card flipping issues." />
+    <MESSAGE value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
   </component>
 </project>
