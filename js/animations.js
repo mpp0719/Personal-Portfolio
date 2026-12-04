@@ -829,13 +829,15 @@
   // Flip-down quality cards — click toggles flip up / down
   function initCardFlip() {
     document.querySelectorAll('.quality-card').forEach(function (card) {
-      card.dataset.flipped = 'down';
-      gsap.set(card, { rotationX: 180 });
+      const flipY = card.classList.contains('card-flip-y');
+      const axis = flipY ? 'rotationY' : 'rotationX';
+      card.dataset.flipped = 'up';
+      gsap.set(card, { [axis]: 0 });
       card.addEventListener('click', function () {
         const isDown = card.dataset.flipped === 'down';
         gsap.to(card, {
-          rotationX: isDown ? 0 : 180,
-          duration: 0.6,
+          [axis]: isDown ? 0 : 180,
+          duration: 0.4,
           ease: 'power2.inOut'
         });
         card.dataset.flipped = isDown ? 'up' : 'down';

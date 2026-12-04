@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: projects.html animation. each project card uses different animations.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: qualities.html text animation effect.">
       <change beforePath="$PROJECT_DIR$/css/qualities-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/qualities-styles.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
@@ -39,61 +38,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0006382838555725" />
-      <entry key="S2" value="1.4951968127825523" />
-      <entry key="S5" value="4.2177703501562025" />
-      <entry key="S10" value="7.836821915119088" />
-      <entry key="S30" value="12.906312677224824" />
-      <entry key="S60" value="14.80093554515771" />
-      <entry key="M2" value="16.9770779222252" />
-      <entry key="M5" value="29.451808395608023" />
-      <entry key="M10" value="48.82791207636354" />
-      <entry key="M15" value="63.1190102871802" />
-      <entry key="M30" value="88.9028857041938" />
-      <entry key="H1" value="110.53078613843958" />
-      <entry key="H2" value="125.04789840491667" />
-      <entry key="H4" value="133.53746898095974" />
-      <entry key="D1" value="141.34981345906309" />
-      <entry key="W1" value="142.76239162119447" />
+      <entry key="MS100" value="1.1170095761244108" />
+      <entry key="MS500" value="1.8844630844417112" />
+      <entry key="S2" value="3.7484225519285204" />
+      <entry key="S5" value="6.260365310371568" />
+      <entry key="S10" value="8.115217315717572" />
+      <entry key="S30" value="10.941666110736818" />
+      <entry key="S60" value="14.696985747715189" />
+      <entry key="M2" value="21.50768174523413" />
+      <entry key="M5" value="37.88180637382315" />
+      <entry key="M10" value="59.61208201367596" />
+      <entry key="M15" value="75.64067507739867" />
+      <entry key="M30" value="104.7496929792051" />
+      <entry key="H1" value="129.43611897690914" />
+      <entry key="H2" value="146.1573016304773" />
+      <entry key="H4" value="155.99150840050024" />
+      <entry key="D1" value="165.07668366592407" />
+      <entry key="W1" value="166.72297304414565" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.40660066557189E-51" />
-      <entry key="MS500" value="8.062398224783377E-11" />
-      <entry key="S2" value="0.0029965122767524454" />
-      <entry key="S5" value="0.09786928703206792" />
-      <entry key="S10" value="0.31284067355775186" />
-      <entry key="S30" value="0.678850909342539" />
-      <entry key="S60" value="0.8239240919784656" />
-      <entry key="M2" value="0.9077026451313588" />
-      <entry key="M5" value="0.9620052461621506" />
-      <entry key="M10" value="0.9808186612020342" />
-      <entry key="M15" value="0.9871712079265659" />
-      <entry key="M30" value="0.9935648986989053" />
-      <entry key="H1" value="0.99677725631101" />
-      <entry key="H2" value="0.998387327799692" />
-      <entry key="H4" value="0.9991933385484975" />
-      <entry key="D1" value="0.9998655112147735" />
-      <entry key="W1" value="0.9999807862089227" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.0186041761022468E-148" />
+      <entry key="S2" value="1.1919630473983756E-37" />
+      <entry key="S5" value="1.700219985051805E-15" />
+      <entry key="S10" value="4.1233723880481674E-8" />
+      <entry key="S30" value="0.0034547571112850863" />
+      <entry key="S60" value="0.0587771818930194" />
+      <entry key="M2" value="0.2424400583505526" />
+      <entry key="M5" value="0.567337841398618" />
+      <entry key="M10" value="0.7532183225324633" />
+      <entry key="M15" value="0.8278416080713633" />
+      <entry key="M30" value="0.9098580153361087" />
+      <entry key="H1" value="0.9538647783287257" />
+      <entry key="H2" value="0.9766600116359457" />
+      <entry key="H4" value="0.9882611049899442" />
+      <entry key="D1" value="0.9980338787130516" />
+      <entry key="W1" value="0.9997188885705701" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.487746296324485E-17" />
-      <entry key="MS500" value="8.008210310252027E-4" />
-      <entry key="S2" value="0.6037225826172041" />
-      <entry key="S5" value="3.682897861681108" />
-      <entry key="S10" value="7.725703999172937" />
-      <entry key="S30" value="13.402521663348056" />
-      <entry key="S60" value="15.526475606867605" />
-      <entry key="M2" value="17.83326488234461" />
-      <entry key="M5" value="30.390900884702386" />
-      <entry key="M10" value="49.795587279467284" />
-      <entry key="M15" value="64.09655836055558" />
-      <entry key="M30" value="89.89084486428267" />
-      <entry key="H1" value="111.52442688402813" />
-      <entry key="H2" value="126.04460633773353" />
-      <entry key="H4" value="134.53579033245643" />
-      <entry key="D1" value="142.34952871113074" />
-      <entry key="W1" value="143.7623508148826" />
+      <entry key="MS100" value="1.0552389000230016" />
+      <entry key="MS500" value="1.8507550190386612" />
+      <entry key="S2" value="3.556086145888419" />
+      <entry key="S5" value="6.039071809909204" />
+      <entry key="S10" value="7.948767253548616" />
+      <entry key="S30" value="10.866066285917379" />
+      <entry key="S60" value="14.703154007140636" />
+      <entry key="M2" value="21.71030753979171" />
+      <entry key="M5" value="38.423841017856944" />
+      <entry key="M10" value="60.34899458915356" />
+      <entry key="M15" value="76.45622582978648" />
+      <entry key="M30" value="105.65226484874745" />
+      <entry key="H1" value="130.38589486626623" />
+      <entry key="H2" value="147.13177225755598" />
+      <entry key="H4" value="156.9786330735929" />
+      <entry key="D1" value="166.07452179626225" />
+      <entry key="W1" value="167.722663805602" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -178,9 +177,17 @@
       <option name="presentableId" value="Default" />
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
-      <workItem from="1796379611904" duration="3134000" />
+      <workItem from="1796379611904" duration="3898000" />
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
+      <option name="closed" value="true" />
+      <created>1796399758839</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796399758839</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -192,6 +199,7 @@
     <MESSAGE value="fix: color issue and delay." />
     <MESSAGE value="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect." />
     <MESSAGE value="feat: projects.html animation. each project card uses different animations." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: projects.html animation. each project card uses different animations." />
+    <MESSAGE value="feat: qualities.html text animation effect." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: qualities.html text animation effect." />
   </component>
 </project>
