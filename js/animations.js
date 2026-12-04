@@ -170,6 +170,26 @@
     gsap.from('.card-ytm, .card-cert, .card-ig, .card-gh', {
       opacity: 0, y: 16, duration: 0.3, stagger: 0.07, ease: 'power2.out', delay: 0.5
     });
+
+    // Glitch on heading — "Beyond the portfolio."
+    glitchCycle('.heading', 0.5);
+
+    // Music equalizer — 8 vertical bars on card-ytm
+    initEqBars();
+
+    // card-ytm hover + icon-music
+    initYtmHover();
+
+    // card-cert hover + linkedin-badge
+    initCertHover();
+
+    // card-ig story ring click + icon-instagram hover
+    initIgStoryRing();
+    initIgHover();
+
+    // card-gh contribution graph + icon-github hover
+    initContribGraph();
+    initGhHover();
   }
 
   // ============================================================
@@ -823,8 +843,122 @@
     });
   }
 
+  // Music equalizer — 8 vertical bars on card-ytm, random wave (bars hardcoded in HTML)
+  function initEqBars() {
+    const bars = Array.from(document.querySelectorAll('.eq-bar'));
+    if (!bars.length) return;
+    gsap.to(bars, {
+      scaleY: () => Math.random() * 0.8 + 0.2,
+      duration: () => Math.random() * 0.2 + 0.1,
+      repeat: -1,
+      yoyo: true,
+      ease: 'power2.inOut',
+      stagger: 0.05
+    });
+  }
+
+  // card-ytm hover + icon-music SVG pulse + glow
+  function initYtmHover() {
+    const card = document.querySelector('.card-ytm');
+    const iconSvg = document.querySelector('.icon-music svg path');
+    const iconBox = document.querySelector('.icon-music');
+    if (!card || !iconSvg || !iconBox) return;
+    card.addEventListener('mouseenter', function () {
+      gsap.to(iconBox, { scale: 1.15, duration: 0.2, ease: 'power2.out' });
+      gsap.to(iconSvg, { stroke: '#56f1e6', strokeWidth: 5, duration: 0.2, ease: 'power2.out' });
+    });
+    card.addEventListener('mouseleave', function () {
+      gsap.to(iconBox, { scale: 1, duration: 0.2, ease: 'power2.out' });
+      gsap.to(iconSvg, { stroke: '#56F1E6', strokeWidth: 4, duration: 0.2, ease: 'power2.out' });
+    });
+  }
+
+  // card-cert hover + linkedin-badge glow
+  function initCertHover() {
+    const card = document.querySelector('.card-cert');
+    const badge = document.querySelector('.linkedin-badge');
+    if (!card || !badge) return;
+    card.addEventListener('mouseenter', function () {
+      gsap.to(badge, { scale: 1.1, duration: 0.2, ease: 'power2.out' });
+      gsap.to(badge, { boxShadow: '0 0 14px rgba(86, 241, 230, 0.8), 0 0 0 rgba(0,0,0,0)', duration: 0.2, ease: 'power2.out' });
+    });
+    card.addEventListener('mouseleave', function () {
+      gsap.to(badge, { scale: 1, duration: 0.2, ease: 'power2.out' });
+      gsap.to(badge, { boxShadow: 'none', duration: 0.2, ease: 'power2.out' });
+    });
+  }
+
+  // card-ig story ring — gradient ring auto-rotates
+  function initIgStoryRing() {
+    const ring = document.querySelector('.story-ring');
+    if (!ring) return;
+  }
+
+  // card-ig hover + icon-instagram SVG pulse + glow
+  function initIgHover() {
+    const card = document.querySelector('.card-ig');
+    const iconSvg = document.querySelector('.icon-instagram svg path');
+    const iconBox = document.querySelector('.icon-instagram');
+    if (!card || !iconSvg || !iconBox) return;
+    card.addEventListener('mouseenter', function () {
+      gsap.to(iconBox, { scale: 1.15, duration: 0.2, ease: 'power2.out' });
+      gsap.to(iconSvg, { stroke: '#ea76d2', strokeWidth: 4.5, duration: 0.2, ease: 'power2.out' });
+    });
+    card.addEventListener('mouseleave', function () {
+      gsap.to(iconBox, { scale: 1, duration: 0.2, ease: 'power2.out' });
+      gsap.to(iconSvg, { stroke: '#EA76D2', strokeWidth: 3.5, duration: 0.2, ease: 'power2.out' });
+    });
+  }
+
+  // card-gh contribution graph 7x16 +   icon-github hover
+  function initContribGraph() {
+    const card = document.querySelector('.card-gh');
+    if (!card) return;
+    const graph = document.createElement('div');
+    graph.className = 'contrib-graph';
+    const rows = 5, cols = 7;
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const cell = document.createElement('div');
+        cell.className = 'contrib-cell';
+        graph.appendChild(cell);
+      }
+    }
+    card.appendChild(graph);
+    const cells = Array.from(document.querySelectorAll('.contrib-cell'));
+    card.addEventListener('mouseenter', function () {
+      gsap.to(cells, {
+        backgroundColor: () => {
+          const tiers = ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353'];
+          return tiers[Math.floor(Math.random() * tiers.length)];
+        },
+        duration: 0.15,
+        ease: 'power2.out',
+        stagger: { each: 0.02, from: 'random' }
+      });
+    });
+    card.addEventListener('mouseleave', function () {
+      gsap.to(cells, { backgroundColor: '#07090e', duration: 0.15, ease: 'power2.in', stagger: 0.01 });
+    });
+  }
+
+  // card-gh hover + icon-github SVG pulse + glow (commit/push activity)
+  function initGhHover() {
+    const card = document.querySelector('.card-gh');
+    const iconSvg = document.querySelector('.icon-github svg path');
+    const iconBox = document.querySelector('.icon-github');
+    if (!card || !iconSvg || !iconBox) return;
+    card.addEventListener('mouseenter', function () {
+      gsap.to(iconBox, { scale: 1.15, duration: 0.2, ease: 'power2.out', repeat: 1, yoyo: true });
+      gsap.to(iconSvg, { stroke: '#d5f596', strokeWidth: 3.5, duration: 0.2, ease: 'power2.out' });
+    });
+    card.addEventListener('mouseleave', function () {
+      gsap.to(iconBox, { scale: 1, duration: 0.2, ease: 'power2.out' });
+      gsap.to(iconSvg, { stroke: '#D5F596', strokeWidth: 3, duration: 0.2, ease: 'power2.out' });
+    });
+  }
+
   // DOM is already ready since this script sits at the bottom of <body>
-})();
 
   // Flip-down quality cards — click toggles flip up / down
   function initCardFlip() {
@@ -930,3 +1064,6 @@
 
     play();
   }
+
+  // DOM is already ready since this script sits at the bottom of <body>
+})();

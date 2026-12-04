@@ -505,14 +505,13 @@
 }
 
 .card-ig .avatar-wrapper {
-  position: absolute;
+  position: relative;
   left: 23px;
   top: 61px;
   width: 64px;
   height: 64px;
   background: #302037;
   border-radius: 32px;
-  overflow: hidden;
 }
 
 .card-ig .avatar-wrapper .avatar-inner {
@@ -722,6 +721,81 @@
   line-height: 23px;
   color: #d5f596;
   white-space: pre-wrap;
+}
+
+/* Card hover — cyberpunk glow, no translate */
+.card-ytm,
+.card-cert,
+.card-ig,
+.card-gh {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+/* Music equalizer bars — card-ytm */
+.eq-container {
+  position: absolute;
+  left: 300px;
+  top: 250px;
+  width: 452px;
+  height: 30px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  z-index: 10;
+}
+.eq-bar {
+  width: 10px;
+  min-height: 4px;
+  background: #56f1e6;
+  border-radius: 2px;
+  transform-origin: bottom;
+  height: 24px;
+}
+
+/* Story ring — card-ig */
+.story-ring {
+  position: absolute;
+  inset: -5px;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  z-index: 2;
+  animation: storyRotate 3s linear infinite;
+}
+.story-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #ff6b6b 0%, #ea76d2 50%, #8e44ad 100%);
+  -webkit-mask: radial-gradient(circle, transparent 33px, #000 35px, transparent 200px);
+  mask: radial-gradient(circle, transparent 33px, #000 35px, transparent 200px);
+  pointer-events: none;
+}
+@keyframes storyRotate {
+  to { transform: rotate(360deg); }
+}
+
+/* Contribution graph — card-gh (CSS grid squares) */
+.contrib-graph {
+  position: absolute;
+  left: 200px;
+  top: 53px;
+  width: 101px;
+  height: 75px;
+  display: inline-grid;
+  grid-template-areas: "squares";
+  grid-template-columns: repeat(7, 11px);
+  grid-template-rows: repeat(5, 11px);
+  grid-gap: 4px;
+}
+.contrib-cell {
+  width: 11px;
+  height: 11px;
+  background: #07090e;
+  border-radius: 2px;
+  opacity: 0.6;
+  transform-origin: bottom;
 }
 
 /* Card hover — cyberpunk glow, no translate */
