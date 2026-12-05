@@ -4,12 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: equalizer animation becomes random, fixes the bar flickering.">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/contact-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/contact-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/education.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0055184254420446" />
-      <entry key="MS500" value="1.5402567601735258" />
-      <entry key="S2" value="4.230172434243911" />
-      <entry key="S5" value="8.403331583621977" />
-      <entry key="S10" value="12.232697248737818" />
-      <entry key="S30" value="16.74321635325682" />
-      <entry key="S60" value="18.636795796355358" />
-      <entry key="M2" value="22.21999631797509" />
-      <entry key="M5" value="33.884626997861815" />
-      <entry key="M10" value="47.665059258168924" />
-      <entry key="M15" value="56.8494467196301" />
-      <entry key="M30" value="76.19839192905492" />
-      <entry key="H1" value="111.01873887728907" />
-      <entry key="H2" value="161.01476038462556" />
-      <entry key="H4" value="207.62033188737306" />
-      <entry key="D1" value="266.298274307426" />
-      <entry key="W1" value="278.8290943637878" />
+      <entry key="MS100" value="1.2030340671474749" />
+      <entry key="MS500" value="2.714673991407304" />
+      <entry key="S2" value="6.335017955385091" />
+      <entry key="S5" value="10.593088826311407" />
+      <entry key="S10" value="15.991591671453712" />
+      <entry key="S30" value="30.46689810005673" />
+      <entry key="S60" value="39.294639430062894" />
+      <entry key="M2" value="45.380264824891285" />
+      <entry key="M5" value="49.89537796183408" />
+      <entry key="M10" value="54.5317439629509" />
+      <entry key="M15" value="61.26674806689064" />
+      <entry key="M30" value="83.39733417372987" />
+      <entry key="H1" value="123.48416058884096" />
+      <entry key="H2" value="181.4115700413329" />
+      <entry key="H4" value="238.4439087512192" />
+      <entry key="D1" value="314.3365507139628" />
+      <entry key="W1" value="331.08103523448654" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.578594939893875E-224" />
-      <entry key="S5" value="4.182972576890988E-90" />
-      <entry key="S10" value="2.0452316682691426E-45" />
-      <entry key="S30" value="1.2693483892021913E-15" />
-      <entry key="S60" value="3.5627915869472196E-8" />
-      <entry key="M2" value="1.8875358505064782E-4" />
-      <entry key="M5" value="0.032386058492177724" />
-      <entry key="M10" value="0.17999154635615086" />
-      <entry key="M15" value="0.31972331214996835" />
-      <entry key="M30" value="0.5957496324557163" />
-      <entry key="H1" value="0.9279322060090742" />
-      <entry key="H2" value="1.2869991813693493" />
-      <entry key="H4" value="1.5792427366107873" />
-      <entry key="D1" value="1.918452395851579" />
-      <entry key="W1" value="1.988030677314978" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="6.528673613687954E-231" />
+      <entry key="S10" value="8.080020800522699E-116" />
+      <entry key="S30" value="4.3231883756436285E-39" />
+      <entry key="S60" value="6.575095722226116E-20" />
+      <entry key="M2" value="2.5641949462211516E-10" />
+      <entry key="M5" value="1.457405580905594E-4" />
+      <entry key="M10" value="0.012074336478791496" />
+      <entry key="M15" value="0.05278555361643813" />
+      <entry key="M30" value="0.24206621070234383" />
+      <entry key="H1" value="0.5914954967216988" />
+      <entry key="H2" value="1.0275332114533424" />
+      <entry key="H4" value="1.4110996583657933" />
+      <entry key="D1" value="1.8827926471446361" />
+      <entry key="W1" value="1.982709125670016" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9568258435567115" />
-      <entry key="MS500" value="1.509167981180428" />
-      <entry key="S2" value="4.203628512366933" />
-      <entry key="S5" value="8.368793191808015" />
-      <entry key="S10" value="12.202346694386176" />
-      <entry key="S30" value="16.72794964139184" />
-      <entry key="S60" value="18.6280832785644" />
-      <entry key="M2" value="22.21461926515261" />
-      <entry key="M5" value="33.912271675765275" />
-      <entry key="M10" value="47.840325324578686" />
-      <entry key="M15" value="57.16468188207689" />
-      <entry key="M30" value="76.79034532140312" />
-      <entry key="H1" value="111.94353394428778" />
-      <entry key="H2" value="162.29940633774999" />
-      <entry key="H4" value="209.19805523169003" />
-      <entry key="D1" value="268.2164043298148" />
-      <entry key="W1" value="280.81707691920195" />
+      <entry key="MS100" value="1.147181910512662" />
+      <entry key="MS500" value="2.689865591846701" />
+      <entry key="S2" value="6.320954421869854" />
+      <entry key="S5" value="10.583309367409008" />
+      <entry key="S10" value="15.976913817788677" />
+      <entry key="S30" value="30.43800779689692" />
+      <entry key="S60" value="39.270267354299214" />
+      <entry key="M2" value="45.36434337982675" />
+      <entry key="M5" value="49.888014650490376" />
+      <entry key="M10" value="54.53954901170164" />
+      <entry key="M15" value="61.316109701022505" />
+      <entry key="M30" value="83.63649192770748" />
+      <entry key="H1" value="124.07296717680069" />
+      <entry key="H2" value="182.43687828982326" />
+      <entry key="H4" value="239.85347731674784" />
+      <entry key="D1" value="316.2189980133752" />
+      <entry key="W1" value="333.06369222766233" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -181,7 +185,7 @@
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
       <workItem from="1796379611904" duration="10048000" />
-      <workItem from="1796454330380" duration="2439000" />
+      <workItem from="1796454330380" duration="4018000" />
     </task>
     <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
       <option name="closed" value="true" />
@@ -231,7 +235,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796454713512</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me.">
+      <option name="closed" value="true" />
+      <created>1796457051010</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796457051010</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -249,6 +261,7 @@
     <MESSAGE value="fix: contribution graph animation freezes if cursor move out halfway." />
     <MESSAGE value="fix: js refactor" />
     <MESSAGE value="fix: equalizer animation becomes random, fixes the bar flickering." />
-    <option name="LAST_COMMIT_MESSAGE" value="fix: equalizer animation becomes random, fixes the bar flickering." />
+    <MESSAGE value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
   </component>
 </project>
