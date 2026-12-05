@@ -1,0 +1,774 @@
+/* ==========================================================================
+   01 / Home — index page
+   Pixel-perfect recreation of Figma design (node 1:78, canvas 1440px)
+   ========================================================================== */
+
+.page {
+    position: relative;
+    width: 1440px;
+    min-height: 900px;
+    background: #07090e;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1440px;
+    height: 104px;
+    overflow: hidden;
+}
+
+.logo {
+    position: absolute;
+    left: 63px;
+    top: 26px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    word-break: break-word;
+}
+
+.logo-underscore {
+    position: absolute;
+    left: 126px;
+    top: 26px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.4;
+    color: #56f1e6;
+    white-space: nowrap;
+}
+
+.logo-sub {
+    position: absolute;
+    left: 166px;
+    top: 40px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #9caaba;
+    white-space: nowrap;
+}
+
+.nav-item {
+    position: absolute;
+    top: 27px;
+    height: 48px;
+    overflow: hidden;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #9caaba;
+    white-space: nowrap;
+}
+
+.nav-item .nav-label {
+    position: absolute;
+    left: 12px;
+    top: 13px;
+}
+
+.nav-item.active {
+    background: #10272b;
+    width: 60px;
+    left: 367px;
+}
+
+.nav-item.active .nav-label {
+    color: #56f1e6;
+}
+
+.nav-item.active .nav-indicator {
+    position: absolute;
+    left: 12px;
+    top: 43px;
+    width: 24px;
+    height: 2px;
+    background: #56f1e6;
+}
+
+.nav-item.about {
+    left: 467px;
+    width: 69px;
+}
+
+.nav-item.education {
+    left: 575px;
+    width: 105px;
+}
+
+.nav-item.projects {
+    left: 717px;
+    width: 96px;
+}
+
+.nav-item.qualities {
+    left: 845px;
+    width: 105px;
+}
+
+.nav-item.personal {
+    left: 971px;
+    width: 99px;
+}
+
+.nav-item.contact {
+    left: 1090px;
+    width: 87px;
+}
+
+.gh {
+    position: absolute;
+    left: 1300px;
+    top: 41px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+}
+
+.nav-divider {
+    position: absolute;
+    left: 64px;
+    top: 103px;
+    width: 1312px;
+    height: 1px;
+    background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+    position: absolute;
+    top: 104px;
+    left: 0;
+    width: 1440px;
+    height: 718px;
+    overflow: hidden;
+}
+
+.kicker {
+    position: absolute;
+    left: 64px;
+    top: 44px;
+    width: 327px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #56f1e6;
+    white-space: nowrap;
+    word-break: break-word;
+}
+
+.heading-1 {
+    position: absolute;
+    left: 60px;
+    top: 91px;
+    width: 800px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 76px;
+    line-height: 1.4;
+    color: #edf3fa;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+.heading-2 {
+    position: absolute;
+    left: 60px;
+    top: 168px;
+    width: 800px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 76px;
+    line-height: 1.4;
+    color: #edf3fa;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+.bio {
+    position: absolute;
+    left: 64px;
+    top: 319px;
+    width: 660px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 0;
+    color: #9caaba;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.bio p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Languages / Frameworks labels — match Figma: p tag has font-size 0 / line-height 0,
+     actual 20px text lives in inner spans, so labels don't collide with values below */
+.lang-label,
+.fw-label {
+    position: absolute;
+    left: 64px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-size: 0;
+    line-height: 0;
+    color: #9caaba;
+    white-space: pre-wrap;
+    word-break: break-word;
+    height: 25px;
+    text-indent: 0;
+}
+
+.lang-label span,
+.fw-label span {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.lang-label {
+    top: 545px;
+}
+
+.fw-label {
+    top: 602px;
+}
+
+.lang-value,
+.fw-value {
+    position: absolute;
+    left: 203px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #9caaba;
+    white-space: pre;
+}
+
+.lang-value {
+    top: 549px;
+}
+
+.fw-value {
+    top: 606px;
+}
+
+/* ---------------------------------------------------------------- Buttons */
+.btn-explore {
+    position: absolute;
+    left: 64px;
+    top: 436px;
+    width: 230px;
+    height: 50px;
+    background: #56f1e6;
+    overflow: hidden;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-explore .btn-text {
+    position: absolute;
+    left: 20px;
+    top: 14px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #07090e;
+    white-space: pre;
+}
+
+.btn-about {
+    position: absolute;
+    left: 310px;
+    top: 436px;
+    width: 160px;
+    height: 50px;
+    border: 1px solid #26313f;
+    overflow: hidden;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-about .btn-text {
+    position: absolute;
+    left: 19px;
+    top: 13px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: pre;
+}
+
+/* ------------------------------------------------------- Terminal terminal */
+.terminal-card {
+    position: absolute;
+    left: 905px;
+    top: 65px;
+    width: 471px;
+    height: 443px;
+    background: #0e131d;
+    border: 1px solid #26313f;
+    overflow: hidden;
+}
+
+.terminal-header {
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    width: 471px;
+    height: 47px;
+    background: #141c28;
+}
+
+.terminal-dots {
+    position: absolute;
+    left: -240px;
+    top: -6px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1;
+    color: #9caaba;
+    white-space: pre;
+}
+
+.terminal-dots .dot-red {
+    color: #a8101a;
+}
+
+.terminal-dots .dot-yellow {
+    color: #dfaf12;
+}
+
+.terminal-dots .dot-green {
+    color: #32d216;
+}
+
+/* Figma: dot spans carry leading-[1.4] while parent p has leading-[0] */
+.terminal-dots span {
+    line-height: 1.4;
+}
+
+.terminal-path {
+    position: absolute;
+    left: 179px;
+    top: 14px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #9caaba;
+    white-space: nowrap;
+}
+
+.whoami {
+    position: absolute;
+    left: 27px;
+    top: 76px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #56f1e6;
+    white-space: nowrap;
+}
+
+.handle {
+    position: absolute;
+    left: 27px;
+    top: 104px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+}
+
+.code-const {
+    position: absolute;
+    left: 27px;
+    top: 170px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #ea76d2;
+    white-space: nowrap;
+}
+
+.code-line {
+    position: absolute;
+    left: 27px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: pre;
+}
+
+.code-handle {
+    top: 208px;
+}
+
+.code-focus {
+    top: 246px;
+}
+
+.code-campus {
+    top: 284px;
+}
+
+.code-mindset {
+    top: 322px;
+}
+
+.code-close {
+    position: absolute;
+    left: 27px;
+    top: 360px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #ea76d2;
+    white-space: nowrap;
+}
+
+/* Human block — same line positions as dev block, cleared before it types */
+.code-human {
+    position: absolute;
+    left: 27px;
+    top: 170px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #ea76d2;
+    white-space: nowrap;
+}
+
+.code-ram {
+    position: absolute;
+    left: 27px;
+    top: 208px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    padding-left: 22px;
+}
+
+.code-cpu {
+    position: absolute;
+    left: 27px;
+    top: 246px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    padding-left: 22px;
+}
+
+.code-playlist {
+    position: absolute;
+    left: 27px;
+    top: 284px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    padding-left: 22px;
+}
+
+.code-hobby {
+    position: absolute;
+    left: 27px;
+    top: 322px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    padding-left: 22px;
+}
+
+.code-vibe {
+    position: absolute;
+    left: 27px;
+    top: 360px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: nowrap;
+    padding-left: 22px;
+}
+
+.code-close2 {
+    position: absolute;
+    left: 27px;
+    top: 398px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #ea76d2;
+    white-space: nowrap;
+}
+
+.terminal-cursor {
+    position: absolute;
+    left: 27px;
+    top: 407px;
+    width: 10px;
+    height: 16px;
+    background: #56f1e6;
+}
+
+/* ------------------------------------------------------- Stat cards */
+.stat-card {
+    position: absolute;
+    top: 543px;
+    width: 164px;
+    height: 117px;
+    background: #0e131d;
+    border: 1px solid #26313f;
+    overflow: hidden;
+    white-space: nowrap;
+    word-break: break-word;
+    line-height: 1.4;
+}
+
+.stat-card .stat-label {
+    position: absolute;
+    top: 24px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 12px;
+    color: #56f1e6;
+}
+
+.stat-card .stat-value {
+    position: absolute;
+    top: 47px;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 500;
+    font-size: 36px;
+    color: #edf3fa;
+}
+
+.stat-projects {
+    left: 684px;
+}
+
+.stat-projects .stat-label {
+    left: 27px;
+}
+
+.stat-projects .stat-value {
+    left: 70px;
+}
+
+.stat-skills {
+    left: 912px;
+}
+
+.stat-skills .stat-label {
+    left: 27px;
+}
+
+.stat-skills .stat-value {
+    left: 59px;
+}
+
+.stat-gh {
+    left: 1141px;
+}
+
+.stat-gh .stat-label {
+    left: 23px;
+    top: 24px;
+}
+
+.stat-gh .stat-value {
+    left: 48px;
+    top: 46px;
+}
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+    position: absolute;
+    top: 822px;
+    left: 0;
+    width: 1440px;
+    height: 78px;
+    overflow: hidden;
+}
+
+.footer-divider {
+    position: absolute;
+    left: 64px;
+    top: 0;
+    width: 1312px;
+    height: 1px;
+    background: #26313f;
+}
+
+.footer-copy {
+    position: absolute;
+    left: 64px;
+    top: 30px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #9caaba;
+    white-space: nowrap;
+}
+
+.footer-page {
+    position: absolute;
+    left: 1128px;
+    top: 30px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #56f1e6;
+    white-space: nowrap;
+}
+
+.footer-next {
+    position: absolute;
+    left: 1240px;
+    top: 26px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #edf3fa;
+    white-space: pre;
+    cursor: pointer;
+}
+
+/* ------------------------------------------------------- Cyberpunk hover */
+.nav-item {
+    transition: transform 0.08s ease, color 0.08s ease, text-shadow 0.08s ease;
+}
+
+.nav-item:hover {
+    transform: translateY(-2px);
+    color: var(--cyber-teal);
+    text-shadow: 0 0 10px rgba(86, 241, 230, 0.6);
+}
+
+.nav-item.active:hover {
+    color: var(--cyber-teal);
+}
+
+/* Headings glitch on hover */
+.heading-1,
+.heading-2 {
+    transition: text-shadow 0.06s ease;
+}
+
+.heading-1.glitch-hover:hover,
+.heading-2.glitch-hover:hover {
+    animation: glitch-text 0.28s steps(2, end) infinite;
+}
+
+/* Buttons */
+.btn-explore {
+    transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.08s ease;
+}
+
+.btn-explore:hover {
+    transform: translateY(-2px) scale(1.02);
+    filter: brightness(1.15);
+    box-shadow: 0 0 18px rgba(86, 241, 230, 0.7);
+}
+
+.btn-about {
+    transition: transform 0.08s ease, border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+.btn-about:hover {
+    transform: translateY(-2px) scale(1.01);
+    border-color: var(--cyber-pink);
+    box-shadow: 0 0 14px rgba(234, 118, 210, 0.5);
+}
+
+/* Stat cards */
+.stat-card {
+    transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+.stat-card:hover {
+    border-color: var(--cyber-teal);
+    box-shadow: 0 0 20px rgba(86, 241, 230, 0.55);
+}
+
+/* All stat cards sit on the same line — no translate */
+.stat-projects,
+.stat-skills,
+.stat-gh {
+    top: 543px;
+}
+
+/* Terminal card */
+.terminal-card {
+    transition: transform 0.08s ease, border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+.terminal-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--cyber-pink);
+    box-shadow: 0 0 20px rgba(234, 118, 210, 0.5);
+}
+
+/* Footer next */
+.footer-next {
+    transition: transform 0.08s ease, text-shadow 0.08s ease;
+}
+
+.footer-next:hover {
+    transform: translateY(-2px);
+    text-shadow: 0 0 10px rgba(86, 241, 230, 0.7);
+}

@@ -1,0 +1,906 @@
+/* ==========================================================================
+   06 / Personal Detail — personal page
+   Pixel-perfect recreation of Figma design (node 1:477, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+  background: #10272b;
+}
+
+.nav-item.personal .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.personal .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 350px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 18px;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 76px;
+  width: 900px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 68px;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.subtext {
+  position: absolute;
+  left: 64px;
+  top: 154px;
+  width: 850px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 17px;
+  line-height: 25px;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.profile-label {
+  position: absolute;
+  left: 1100px;
+  top: 48px;
+  width: 276px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 17px;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------- Card 1: YouTube Music / YTMSC 3 */
+.card-ytm {
+  position: absolute;
+  left: 64px;
+  top: 206px;
+  width: 508px;
+  height: 484px;
+  background: #102127;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.card-ytm .section-label {
+  position: absolute;
+  left: 27px;
+  top: 23px;
+  width: 360px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.card-ytm .cover {
+  position: absolute;
+  left: 27px;
+  top: 69px;
+  width: 232px;
+  height: 232px;
+  overflow: hidden;
+}
+
+.card-ytm .cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.card-ytm .platform {
+  position: absolute;
+  left: 283px;
+  top: 75px;
+  width: 196px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 0;
+  color: #56f1e6;
+  white-space: pre-wrap;
+}
+
+.card-ytm .platform p {
+  margin: 0;
+  line-height: 20px;
+}
+
+.card-ytm .title {
+  position: absolute;
+  left: 283px;
+  top: 142px;
+  width: 196px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 29px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.card-ytm .title p {
+  margin: 0;
+  line-height: 37px;
+}
+
+.card-ytm .subtitle {
+  position: absolute;
+  left: 27px;
+  top: 325px;
+  width: 452px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 43px;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.card-ytm .meta {
+  position: absolute;
+  left: 27px;
+  top: 375px;
+  width: 452px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 21px;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.card-ytm .listen-link {
+  position: absolute;
+  left: 27px;
+  top: 415px;
+  width: 452px;
+  height: 44px;
+  background: #56f1e6;
+  display: block;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-ytm .listen-link .link-text {
+  position: absolute;
+  left: 18px;
+  top: 11px;
+  width: 380px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 22px;
+  color: #07090e;
+  white-space: pre;
+}
+
+.card-ytm .listen-link .arrow {
+  position: absolute;
+  left: 412px;
+  top: 10px;
+  width: 22px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  color: #07090e;
+  white-space: pre;
+}
+
+/* ------------------------------------------------------- Card 2: Certificates / LinkedIn */
+.card-cert {
+  position: absolute;
+  left: 596px;
+  top: 206px;
+  width: 780px;
+  height: 224px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.card-cert .section-label {
+  position: absolute;
+  left: 27px;
+  top: 23px;
+  width: 500px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.card-cert .title {
+  position: absolute;
+  left: 27px;
+  top: 56px;
+  width: 612px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 42px;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.card-cert .description {
+  position: absolute;
+  left: 27px;
+  top: 107px;
+  width: 612px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 0;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.card-cert .description p {
+  margin: 0;
+  line-height: 24px;
+}
+
+.card-cert .linkedin-badge {
+  position: absolute;
+  left: 687px;
+  top: 27px;
+  width: 64px;
+  height: 64px;
+  background: #142b37;
+}
+
+.card-cert .linkedin-badge .in-text {
+  position: absolute;
+  left: 14px;
+  top: 6px;
+  width: 44px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 50px;
+  color: #56f1e6;
+  white-space: pre;
+}
+
+.card-cert .view-link {
+  position: absolute;
+  left: 27px;
+  top: 169px;
+  width: 390px;
+  height: 30px;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-cert .view-link .link-text {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 390px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 23px;
+  color: #56f1e6;
+  white-space: pre-wrap;
+}
+
+/* ------------------------------------------------------- Card 3: Instagram */
+.card-ig {
+  position: absolute;
+  left: 596px;
+  top: 450px;
+  width: 380px;
+  height: 240px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.card-ig .section-label {
+  position: absolute;
+  left: 23px;
+  top: 21px;
+  width: 266px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
+.card-ig .arrow {
+  position: absolute;
+  left: 331px;
+  top: 17px;
+  width: 24px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 28px;
+  color: #ea76d2;
+  white-space: pre;
+}
+
+.card-ig .avatar-wrapper {
+  position: relative;
+  left: 23px;
+  top: 61px;
+  width: 64px;
+  height: 64px;
+  background: #302037;
+  border-radius: 32px;
+}
+
+.card-ig .avatar-wrapper .avatar-inner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 449px;
+  overflow: hidden;
+}
+
+.card-ig .avatar-wrapper img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  border-radius: 449px;
+}
+
+.card-ig .title {
+  position: absolute;
+  left: 103px;
+  top: 62px;
+  width: 248px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #edf3fa;
+  white-space: pre;
+}
+
+.card-ig .handle {
+  position: absolute;
+  left: 103px;
+  top: 99px;
+  width: 248px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 20px;
+  color: #9caaba;
+  white-space: pre;
+}
+
+.card-ig .description {
+  position: absolute;
+  left: 23px;
+  top: 147px;
+  width: 332px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 23px;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.card-ig .visit-link {
+  position: absolute;
+  left: 23px;
+  top: 189px;
+  width: 332px;
+  height: 28px;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-ig .visit-link .link-text {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 332px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 23px;
+  color: #ea76d2;
+  white-space: pre-wrap;
+}
+
+/* ------------------------------------------------------- Card 4: GitHub */
+.card-gh {
+  position: absolute;
+  left: 996px;
+  top: 450px;
+  width: 380px;
+  height: 240px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+}
+
+.card-gh .section-label {
+  position: absolute;
+  left: 23px;
+  top: 21px;
+  width: 285px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 16px;
+  color: #d5f596;
+  white-space: nowrap;
+}
+
+.card-gh .arrow {
+  position: absolute;
+  left: 331px;
+  top: 17px;
+  width: 24px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 28px;
+  color: #d5f596;
+  white-space: pre;
+}
+
+.card-gh .avatar-wrapper {
+  position: absolute;
+  left: 23px;
+  top: 61px;
+  width: 64px;
+  height: 64px;
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.card-gh .avatar-wrapper img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  border-radius: 32px;
+}
+
+.card-gh .title {
+  position: absolute;
+  left: 103px;
+  top: 62px;
+  width: 248px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #edf3fa;
+  white-space: pre;
+}
+
+.card-gh .handle {
+  position: absolute;
+  left: 103px;
+  top: 99px;
+  width: 248px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 20px;
+  color: #9caaba;
+  white-space: pre;
+}
+
+.card-gh .description {
+  position: absolute;
+  left: 23px;
+  top: 147px;
+  width: 332px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 23px;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.card-gh .visit-link {
+  position: absolute;
+  left: 23px;
+  top: 189px;
+  width: 332px;
+  height: 28px;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-gh .visit-link .link-text {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 332px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 23px;
+  color: #d5f596;
+  white-space: pre-wrap;
+}
+
+/* Card hover — cyberpunk glow, no translate */
+.card-ytm,
+.card-cert,
+.card-ig,
+.card-gh {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+
+/* Music equalizer bars — card-ytm */
+.eq-container {
+  position: absolute;
+  left: 300px;
+  top: 250px;
+  width: 452px;
+  height: 30px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  z-index: 10;
+}
+.eq-bar {
+  width: 10px;
+  min-height: 4px;
+  background: #56f1e6;
+  border-radius: 2px;
+  transform-origin: bottom;
+  height: 24px;
+}
+
+/* Story ring — card-ig */
+.story-ring {
+  position: absolute;
+  inset: -5px;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  z-index: 2;
+  animation: storyRotate 3s linear infinite;
+}
+.story-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, #ff6b6b 0%, #ea76d2 50%, #8e44ad 100%);
+  -webkit-mask: radial-gradient(circle, transparent 33px, #000 35px, transparent 200px);
+  mask: radial-gradient(circle, transparent 33px, #000 35px, transparent 200px);
+  pointer-events: none;
+}
+@keyframes storyRotate {
+  to { transform: rotate(360deg); }
+}
+
+/* Contribution graph — card-gh (CSS grid squares) */
+.contrib-graph {
+  position: absolute;
+  left: 200px;
+  top: 53px;
+  width: 101px;
+  height: 75px;
+  display: inline-grid;
+  grid-template-areas: "squares";
+  grid-template-columns: repeat(7, 11px);
+  grid-template-rows: repeat(5, 11px);
+  grid-gap: 4px;
+}
+.contrib-cell {
+  width: 11px;
+  height: 11px;
+  background: #07090e;
+  border-radius: 2px;
+  opacity: 0.6;
+  transform-origin: bottom;
+}
+
+/* Card hover — cyberpunk glow, no translate */
+.card-ytm,
+.card-cert,
+.card-ig,
+.card-gh {
+  transition: border-color 0.08s ease, box-shadow 0.08s ease;
+}
+.card-ytm:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.card-cert:hover { border-color: #56f1e6; box-shadow: 0 0 20px rgba(86, 241, 230, 0.55); }
+.card-ig:hover { border-color: #ea76d2; box-shadow: 0 0 20px rgba(234, 118, 210, 0.55); }
+.card-gh:hover { border-color: #d5f596; box-shadow: 0 0 20px rgba(213, 245, 150, 0.55); }
+
+/* Icon positioning within cards */
+.icon-music,
+.icon-instagram,
+.card-gh .icon-github {
+  position: absolute;
+  pointer-events: none;
+}
+
+.icon-music {
+  left: 416px;
+  top: 326px;
+  width: 48px;
+  height: 48px;
+}
+
+.icon-instagram {
+  left: 320px;
+  top: 63px;
+  width: 36px;
+  height: 36px;
+}
+
+.card-gh .icon-github {
+  left: 320px;
+  top: 63px;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-music svg,
+.icon-instagram svg,
+.card-gh .icon-github svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-next {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+  cursor: pointer;
+}

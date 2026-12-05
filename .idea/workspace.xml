@@ -1,4 +1,280 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/personal-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/personal-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/education.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="47" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mpp0719&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mpp0719/Personal-Portfolio.git&quot;,
+    &quot;accountId&quot;: &quot;e86253c9-dcd5-4982-8de7-20c84f4926d1&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000042133872" />
+      <entry key="S30" value="1.003911993675237" />
+      <entry key="S60" value="1.1295998537262173" />
+      <entry key="M2" value="2.098803410965825" />
+      <entry key="M5" value="8.299498229314514" />
+      <entry key="M10" value="16.49961767697376" />
+      <entry key="M15" value="21.670365373924067" />
+      <entry key="M30" value="35.70192175935541" />
+      <entry key="H1" value="70.54507231843037" />
+      <entry key="H2" value="135.7930394009728" />
+      <entry key="H4" value="213.54486178238426" />
+      <entry key="D1" value="334.6632668339609" />
+      <entry key="W1" value="363.8302600224154" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.6714401018641834E-17" />
+      <entry key="MS500" value="6.704552382277973E-4" />
+      <entry key="S2" value="0.25907094165562794" />
+      <entry key="S5" value="0.8796635509847741" />
+      <entry key="S10" value="1.3255412215823474" />
+      <entry key="S30" value="1.7435005957809684" />
+      <entry key="S60" value="1.867317885982575" />
+      <entry key="M2" value="1.9325119076693433" />
+      <entry key="M5" value="1.9727243325802575" />
+      <entry key="M10" value="1.9863285377002198" />
+      <entry key="M15" value="1.9914360449751312" />
+      <entry key="M30" value="2.020579981762443" />
+      <entry key="H1" value="2.18837808989908" />
+      <entry key="H2" value="2.582242241251176" />
+      <entry key="H4" value="3.0626839372688712" />
+      <entry key="D1" value="3.795944021042933" />
+      <entry key="W1" value="3.969379163334426" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6285066872609142" />
+      <entry key="MS500" value="0.9114347340325621" />
+      <entry key="S2" value="1.1212432133722114" />
+      <entry key="S5" value="1.6676903981778435" />
+      <entry key="S10" value="2.152489900575334" />
+      <entry key="S30" value="2.666771565905247" />
+      <entry key="S60" value="2.9522792334062515" />
+      <entry key="M2" value="4.006178202679787" />
+      <entry key="M5" value="10.260197250460681" />
+      <entry key="M10" value="18.479297736870148" />
+      <entry key="M15" value="23.657155162591245" />
+      <entry key="M30" value="37.71979183410965" />
+      <entry key="H1" value="72.7313512401301" />
+      <entry key="H2" value="138.3733946767485" />
+      <entry key="H4" value="216.60607824998226" />
+      <entry key="D1" value="338.45882884705213" />
+      <entry key="W1" value="367.7995798862514" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MzhmOu12qsTeV3DL9LUhW701YO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.personal.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.qualities.html.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/home-page&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task id="LOCAL-00001" summary="feat: page transition effect, with layout entry effect.">
+      <option name="closed" value="true" />
+      <created>1796332970144</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796332970144</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: about.html animations. skill-chips border glow left to right. typewriter profile info.">
+      <option name="closed" value="true" />
+      <created>1796334157049</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796334157049</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fix: color issue and delay.">
+      <option name="closed" value="true" />
+      <created>1796334522232</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796334522232</updated>
+    </task>
+    <task id="LOCAL-00004" summary="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect.">
+      <option name="closed" value="true" />
+      <created>1796335669324</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796335669324</updated>
+    </task>
+    <task id="LOCAL-00005" summary="feat: projects.html animation. each project card uses different animations.">
+      <option name="closed" value="true" />
+      <created>1796336326849</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796336326849</updated>
+    </task>
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: projects.html animation. each project card uses different animations." />
+      <created>1796359468320</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796359468320</updated>
+      <workItem from="1796359473578" duration="4326000" />
+      <workItem from="1796379611904" duration="10048000" />
+      <workItem from="1796454330380" duration="4637000" />
+    </task>
+    <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
+      <option name="closed" value="true" />
+      <created>1796399758839</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796399758839</updated>
+    </task>
+    <task id="LOCAL-00007" summary="fix: qualities.html qualities card flipping issues.">
+      <option name="closed" value="true" />
+      <created>1796401554775</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796401554775</updated>
+    </task>
+    <task id="LOCAL-00008" summary="feat: personal.html animations. gh contribution mock, eq bar, story ring.">
+      <option name="closed" value="true" />
+      <created>1796407834816</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796407834816</updated>
+    </task>
+    <task id="LOCAL-00009" summary="fix: contribution graph animation freezes if cursor move out halfway.">
+      <option name="closed" value="true" />
+      <created>1796408179585</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796408179585</updated>
+    </task>
+    <task id="LOCAL-00010" summary="fix: js refactor">
+      <option name="closed" value="true" />
+      <created>1796454375097</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796454375097</updated>
+    </task>
+    <task id="LOCAL-00011" summary="fix: equalizer animation becomes random, fixes the bar flickering.">
+      <option name="closed" value="true" />
+      <created>1796454713512</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796454713512</updated>
+    </task>
+    <task id="LOCAL-00012" summary="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me.">
+      <option name="closed" value="true" />
+      <created>1796457051010</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796457051010</updated>
+    </task>
+    <task id="LOCAL-00013" summary="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
+      <option name="closed" value="true" />
+      <created>1796462192674</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796462192674</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: page transition effect, with layout entry effect." />
+    <MESSAGE value="feat: about.html animations. skill-chips border glow left to right. typewriter profile info." />
+    <MESSAGE value="fix: color issue and delay." />
+    <MESSAGE value="feat: education.html animations. institute name on hover changes color. timeline dot water ripple effects. number glowing. title text glitch effect." />
+    <MESSAGE value="feat: projects.html animation. each project card uses different animations." />
+    <MESSAGE value="feat: qualities.html text animation effect." />
+    <MESSAGE value="fix: qualities.html qualities card flipping issues." />
+    <MESSAGE value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
+    <MESSAGE value="fix: contribution graph animation freezes if cursor move out halfway." />
+    <MESSAGE value="fix: js refactor" />
+    <MESSAGE value="fix: equalizer animation becomes random, fixes the bar flickering." />
+    <MESSAGE value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
+    <MESSAGE value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
+  </component>
 </project>

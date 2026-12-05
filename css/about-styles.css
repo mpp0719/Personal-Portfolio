@@ -1,0 +1,437 @@
+/* ==========================================================================
+   02 / About — about page
+   Pixel-perfect recreation of Figma design (node 1:139, canvas 1440px)
+   ========================================================================== */
+
+.page {
+  position: relative;
+  width: 1440px;
+  min-height: 900px;
+  background: #07090e;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 104px;
+  overflow: hidden;
+}
+
+.logo {
+  position: absolute;
+  left: 64px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.logo-underscore {
+  position: absolute;
+  left: 126px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.logo-sub {
+  position: absolute;
+  left: 166px;
+  top: 40px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item {
+  position: absolute;
+  top: 27px;
+  height: 48px;
+  overflow: hidden;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.nav-item .nav-label {
+  position: absolute;
+  left: 12px;
+  top: 13px;
+}
+
+.nav-item.home {
+  left: 367px;
+  width: 60px;
+}
+
+.nav-item.about {
+  left: 467px;
+  width: 69px;
+  background: #10272b;
+}
+
+.nav-item.about .nav-label {
+  color: #56f1e6;
+}
+
+.nav-item.about .nav-indicator {
+  position: absolute;
+  left: 12px;
+  top: 43px;
+  width: 24px;
+  height: 2px;
+  background: #56f1e6;
+}
+
+.nav-item.education {
+  left: 575px;
+  width: 105px;
+}
+
+.nav-item.projects {
+  left: 717px;
+  width: 96px;
+}
+
+.nav-item.qualities {
+  left: 845px;
+  width: 105px;
+}
+
+.nav-item.personal {
+  left: 971px;
+  width: 99px;
+}
+
+.nav-item.contact {
+  left: 1090px;
+  width: 87px;
+}
+
+.gh {
+  position: absolute;
+  left: 1300px;
+  top: 41px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+}
+
+.nav-divider {
+  position: absolute;
+  left: 64px;
+  top: 103px;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+/* ----------------------------------------------------------------- Main */
+.main {
+  position: absolute;
+  top: 104px;
+  left: 0;
+  width: 1440px;
+  height: 718px;
+  overflow: hidden;
+}
+
+.kicker {
+  position: absolute;
+  left: 64px;
+  top: 44px;
+  width: 212px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.heading {
+  position: absolute;
+  left: 60px;
+  top: 82px;
+  width: 760px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 0;
+  color: #edf3fa;
+  white-space: pre-wrap;
+}
+
+.heading p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.bio-1,
+.bio-2 {
+  position: absolute;
+  left: 64px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #9caaba;
+  white-space: pre-wrap;
+}
+
+.bio-1 {
+  top: 281px;
+  width: 700px;
+  font-size: 18px;
+  line-height: 0;
+}
+
+.bio-2 {
+  top: 389px;
+  width: 690px;
+  font-size: 17px;
+  line-height: 0;
+}
+
+.bio-1 p,
+.bio-2 p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.tagline {
+  position: absolute;
+  left: 64px;
+  top: 516px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #ea76d2;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------- Profile card */
+.profile-card {
+  position: absolute;
+  left: 893px;
+  top: 49px;
+  width: 483px;
+  height: 406px;
+  background: #0e131d;
+  border: 1px solid #26313f;
+  overflow: hidden;
+  --shadow: 0;
+}
+.profile-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 22px rgba(86, 241, 230, 0.8), 0 0 4px rgba(234, 118, 210, 0.4);
+  opacity: var(--shadow);
+  pointer-events: none;
+}
+
+.profile-label {
+  position: absolute;
+  left: 27px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.profile-value {
+  position: absolute;
+  left: 27px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  opacity: 0; /* start blank — typewriter fills them in */
+}
+
+.profile-card .profile-label.profile {
+  top: 24px;
+  color: #56f1e6;
+}
+
+.profile-card .profile-label.name {
+  top: 83px;
+}
+
+.profile-card .profile-value.name {
+  top: 104px;
+}
+
+.profile-divider {
+  position: absolute;
+  left: 27px;
+  width: 427px;
+  height: 1px;
+  background: #26313f;
+}
+
+.profile-card .profile-divider.d0 { top: 150px; }
+.profile-card .profile-divider.d1 { top: 230px; }
+.profile-card .profile-divider.d2 { top: 310px; }
+
+.profile-card .profile-label.github { top: 163px; }
+.profile-card .profile-value.github { top: 184px; }
+
+.profile-card .profile-label.focus { top: 243px; }
+.profile-card .profile-value.focus { top: 264px; }
+
+.profile-card .profile-label.education { top: 323px; }
+.profile-card .profile-value.education { top: 344px; }
+
+/* ------------------------------------------------------- My Toolkit */
+.toolkit-label {
+  position: absolute;
+  left: 64px;
+  top: 601px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.skill-chip {
+  position: absolute;
+  top: 587px;
+  height: 52px;
+  border: 1px solid #26313f;
+  overflow: clip;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skill-chip .chip-icon {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.skill-chip .chip-icon img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  max-width: none;
+}
+
+.skill-chip .chip-label {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.skill-chip.java   { left: 163px; width: 88px; }
+.skill-chip.spring-boot { left: 259px; width: 144px; }
+.skill-chip.cpp    { left: 411px; width: 83px; }
+.skill-chip.javascript { left: 502px; width: 135px; }
+.skill-chip.mysql  { left: 645px; width: 106px; }
+.skill-chip.h2     { left: 759px; width: 73px; }
+.skill-chip.kotlin { left: 953px; width: 97px; }
+.skill-chip.docker { left: 1058px; width: 106px; }
+.skill-chip.github { left: 840px; width: 105px; }
+.skill-chip.php    { left: 1172px; width: 82px; }
+
+/* ---------------------------------------------------------------- Footer */
+.footer {
+  position: absolute;
+  top: 822px;
+  left: 0;
+  width: 1440px;
+  height: 78px;
+  overflow: hidden;
+}
+
+.footer-divider {
+  position: absolute;
+  left: 64px;
+  top: 0;
+  width: 1312px;
+  height: 1px;
+  background: #26313f;
+}
+
+.footer-copy {
+  position: absolute;
+  left: 64px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #9caaba;
+  white-space: nowrap;
+}
+
+.footer-page {
+  position: absolute;
+  left: 1128px;
+  top: 30px;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #56f1e6;
+  white-space: nowrap;
+}
+
+.footer-next {
+  position: absolute;
+  left: 1240px;
+  top: 26px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #edf3fa;
+  white-space: pre;
+  cursor: pointer;
+}
