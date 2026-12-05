@@ -5,6 +5,12 @@
 (function () {
     'use strict';
 
+    // Reset scroll on every load to prevent cumulative scroll position issues
+    window.scrollTo(0, 0);
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+
     console.log('[animations.js] loaded');
 
     const page = document.querySelector('.page');
@@ -460,7 +466,7 @@
         // ------------------------------------------------- Nav items fade-in
         gsap.from('.nav-item', {
             opacity: 0,
-            y: -10,
+            y: 0,
             duration: 0.3,
             stagger: 0.04,
             ease: 'power2.out',

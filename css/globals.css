@@ -110,3 +110,28 @@ a {
   vertical-align: middle;
   fill: currentColor;
 }
+
+/* GitHub icon for nav header */
+.icon-github {
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  vertical-align: middle;
+}
+
+/* Header nav GH + arrow in cyan */
+.gh { color: #56f1e6 !important; }
+
+.gh { transition: color 0.2s ease; }
+.gh:hover { color: #edf3fa !important; }
+
+.gh:hover .icon-github path {
+  stroke: #edf3fa;
+  stroke-width: 3;
+}
+.icon-github path {
+  transition: stroke 0.2s ease, stroke-width 0.2s ease;
+}
+.icon-diag {
+  transition: fill 0.2s ease;
+}

@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/personal-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/personal-styles.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/education.html" afterDir="false" />
@@ -13,6 +16,8 @@
       <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,61 +48,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1632670374093705" />
-      <entry key="MS500" value="2.2339828147112555" />
-      <entry key="S2" value="5.230970154416881" />
-      <entry key="S5" value="9.961227309119248" />
-      <entry key="S10" value="15.52033946547959" />
-      <entry key="S30" value="23.44684833075423" />
-      <entry key="S60" value="26.431370292284786" />
-      <entry key="M2" value="28.135178976350037" />
-      <entry key="M5" value="29.234042675205067" />
-      <entry key="M10" value="29.756992535485168" />
-      <entry key="M15" value="30.909952012519675" />
-      <entry key="M30" value="41.38769704497153" />
-      <entry key="H1" value="75.82439306702254" />
-      <entry key="H2" value="140.5573381116241" />
-      <entry key="H4" value="216.1544493528972" />
-      <entry key="D1" value="331.6327537366948" />
-      <entry key="W1" value="359.135606460366" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000042133872" />
+      <entry key="S30" value="1.003911993675237" />
+      <entry key="S60" value="1.1295998537262173" />
+      <entry key="M2" value="2.098803410965825" />
+      <entry key="M5" value="8.299498229314514" />
+      <entry key="M10" value="16.49961767697376" />
+      <entry key="M15" value="21.670365373924067" />
+      <entry key="M30" value="35.70192175935541" />
+      <entry key="H1" value="70.54507231843037" />
+      <entry key="H2" value="135.7930394009728" />
+      <entry key="H4" value="213.54486178238426" />
+      <entry key="D1" value="334.6632668339609" />
+      <entry key="W1" value="363.8302600224154" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="1.3917360471992492E-270" />
-      <entry key="S30" value="1.1164834557409894E-90" />
-      <entry key="S60" value="1.0566378072646221E-45" />
-      <entry key="M2" value="3.2505965718074206E-23" />
-      <entry key="M5" value="1.0110793521504187E-9" />
-      <entry key="M10" value="3.1802823641220485E-5" />
-      <entry key="M15" value="0.0010067385182453632" />
-      <entry key="M30" value="0.033429892035987306" />
-      <entry key="H1" value="0.21981222565934397" />
-      <entry key="H2" value="0.6263918066175587" />
-      <entry key="H4" value="1.1017493094903248" />
-      <entry key="D1" value="1.8067164978960142" />
-      <entry key="W1" value="1.9710610651749159" />
+      <entry key="MS100" value="4.6714401018641834E-17" />
+      <entry key="MS500" value="6.704552382277973E-4" />
+      <entry key="S2" value="0.25907094165562794" />
+      <entry key="S5" value="0.8796635509847741" />
+      <entry key="S10" value="1.3255412215823474" />
+      <entry key="S30" value="1.7435005957809684" />
+      <entry key="S60" value="1.867317885982575" />
+      <entry key="M2" value="1.9325119076693433" />
+      <entry key="M5" value="1.9727243325802575" />
+      <entry key="M10" value="1.9863285377002198" />
+      <entry key="M15" value="1.9914360449751312" />
+      <entry key="M30" value="2.020579981762443" />
+      <entry key="H1" value="2.18837808989908" />
+      <entry key="H2" value="2.582242241251176" />
+      <entry key="H4" value="3.0626839372688712" />
+      <entry key="D1" value="3.795944021042933" />
+      <entry key="W1" value="3.969379163334426" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1148508107317645" />
-      <entry key="MS500" value="2.2146977606151355" />
-      <entry key="S2" value="5.219359893599965" />
-      <entry key="S5" value="9.952179120787676" />
-      <entry key="S10" value="15.513119463084704" />
-      <entry key="S30" value="23.44311688120597" />
-      <entry key="S60" value="26.42925056329845" />
-      <entry key="M2" value="28.134046157938553" />
-      <entry key="M5" value="29.2335706184107" />
-      <entry key="M10" value="29.756773822619163" />
-      <entry key="M15" value="30.910733199947167" />
-      <entry key="M30" value="41.42064477781847" />
-      <entry key="H1" value="76.0431656970394" />
-      <entry key="H2" value="141.18235337098804" />
-      <entry key="H4" value="217.25499312301545" />
-      <entry key="D1" value="333.4391371564136" />
-      <entry key="W1" value="361.1066154586426" />
+      <entry key="MS100" value="0.6285066872609142" />
+      <entry key="MS500" value="0.9114347340325621" />
+      <entry key="S2" value="1.1212432133722114" />
+      <entry key="S5" value="1.6676903981778435" />
+      <entry key="S10" value="2.152489900575334" />
+      <entry key="S30" value="2.666771565905247" />
+      <entry key="S60" value="2.9522792334062515" />
+      <entry key="M2" value="4.006178202679787" />
+      <entry key="M5" value="10.260197250460681" />
+      <entry key="M10" value="18.479297736870148" />
+      <entry key="M15" value="23.657155162591245" />
+      <entry key="M30" value="37.71979183410965" />
+      <entry key="H1" value="72.7313512401301" />
+      <entry key="H2" value="138.3733946767485" />
+      <entry key="H4" value="216.60607824998226" />
+      <entry key="D1" value="338.45882884705213" />
+      <entry key="W1" value="367.7995798862514" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,22 +117,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "JavaScript Debug.personal.html.executor": "Run",
-    "JavaScript Debug.qualities.html.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "feature/home-page",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.personal.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.qualities.html.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/home-page&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>

@@ -4,6 +4,12 @@
 (function() {
   'use strict';
 
+  // Reset scroll on every load to prevent cumulative scroll position issues
+  window.scrollTo(0, 0);
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+
   // ==========================================================================
   // Navigation - Page linking + cyberpunk page exit
   // ==========================================================================
