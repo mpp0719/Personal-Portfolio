@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="Completed readme.md and added the screenshots into project dir">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="Moved html to the root for deployment">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,62 +36,65 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2333255762432789" />
-      <entry key="MS500" value="1.9463894731692344" />
-      <entry key="S2" value="4.530771961854866" />
-      <entry key="S5" value="8.64035991870325" />
-      <entry key="S10" value="11.87009604250608" />
-      <entry key="S30" value="16.674144414274462" />
-      <entry key="S60" value="20.2736716186934" />
-      <entry key="M2" value="23.59146756421385" />
-      <entry key="M5" value="27.25163504833358" />
-      <entry key="M10" value="33.52334201587154" />
-      <entry key="M15" value="40.57273647944402" />
-      <entry key="M30" value="59.78547996730416" />
-      <entry key="H1" value="96.5372088746797" />
-      <entry key="H2" value="163.97121069354236" />
-      <entry key="H4" value="249.09953398239315" />
-      <entry key="D1" value="390.39559244280883" />
-      <entry key="W1" value="425.69755824683415" />
+      <entry key="MS100" value="1.0007712563973596" />
+      <entry key="MS500" value="1.3996088481942246" />
+      <entry key="S2" value="3.7726207738944666" />
+      <entry key="S5" value="6.055818548154129" />
+      <entry key="S10" value="7.321912003613533" />
+      <entry key="S30" value="8.386688649989486" />
+      <entry key="S60" value="8.76951558836139" />
+      <entry key="M2" value="10.356899813304299" />
+      <entry key="M5" value="18.025818244545032" />
+      <entry key="M10" value="28.32899350968103" />
+      <entry key="M15" value="37.116333846678145" />
+      <entry key="M30" value="58.777121930940254" />
+      <entry key="H1" value="97.09111226917433" />
+      <entry key="H2" value="165.63617284134702" />
+      <entry key="H4" value="252.4649628641532" />
+      <entry key="D1" value="397.90988410068474" />
+      <entry key="W1" value="434.46574642624637" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.8975996986345157E-81" />
-      <entry key="S2" value="6.600109649779585E-21" />
-      <entry key="S5" value="8.468772380525553E-9" />
-      <entry key="S10" value="9.202593319562468E-5" />
-      <entry key="S30" value="0.045147815685031914" />
-      <entry key="S60" value="0.2124801536265056" />
-      <entry key="M2" value="0.46095642004394444" />
-      <entry key="M5" value="0.7389105281003021" />
-      <entry key="M10" value="0.9594966567754154" />
-      <entry key="M15" value="1.1787920424403717" />
-      <entry key="M30" value="1.7031297982069122" />
-      <entry key="H1" value="2.3108384349766267" />
-      <entry key="H2" value="3.0050378175168935" />
-      <entry key="H4" value="3.7009485667885866" />
-      <entry key="D1" value="4.71765237648572" />
-      <entry key="W1" value="4.957588726636282" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.969575511746485E-92" />
+      <entry key="S5" value="2.0784953362514515E-37" />
+      <entry key="S10" value="4.559051805201885E-19" />
+      <entry key="S30" value="7.696468727215505E-7" />
+      <entry key="S60" value="8.772952027245171E-4" />
+      <entry key="M2" value="0.029619216041966958" />
+      <entry key="M5" value="0.24646617834827778" />
+      <entry key="M10" value="0.5541485537481197" />
+      <entry key="M15" value="0.8175086456669924" />
+      <entry key="M30" value="1.4183235920987842" />
+      <entry key="H1" value="2.1087901872741015" />
+      <entry key="H2" value="2.870660521178419" />
+      <entry key="H4" value="3.617253929045646" />
+      <entry key="D1" value="4.699701351392389" />
+      <entry key="W1" value="4.954889464326074" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9761916452307662" />
-      <entry key="MS500" value="1.6308137730507737" />
-      <entry key="S2" value="4.36013080609197" />
-      <entry key="S5" value="8.490783779661937" />
-      <entry key="S10" value="11.76094900591949" />
-      <entry key="S30" value="16.66997269193501" />
-      <entry key="S60" value="20.45791626302388" />
-      <entry key="M2" value="24.0365846159063" />
-      <entry key="M5" value="27.983476120033707" />
-      <entry key="M10" value="34.4786906418882" />
-      <entry key="M15" value="41.74821154884249" />
-      <entry key="M30" value="61.486149997246066" />
-      <entry key="H1" value="98.8459979632392" />
-      <entry key="H2" value="166.97437693246968" />
-      <entry key="H4" value="252.79898309964813" />
-      <entry key="D1" value="395.1128363278446" />
-      <entry key="W1" value="430.655082940369" />
+      <entry key="MS100" value="0.9533774251543631" />
+      <entry key="MS500" value="1.3863449201793918" />
+      <entry key="S2" value="3.764201724114241" />
+      <entry key="S5" value="6.050488453609499" />
+      <entry key="S10" value="7.318696566182094" />
+      <entry key="S30" value="8.385461489904886" />
+      <entry key="S60" value="8.769640845083705" />
+      <entry key="M2" value="10.385177839478875" />
+      <entry key="M5" value="18.26979562285266" />
+      <entry key="M10" value="28.880680792582424" />
+      <entry key="M15" value="37.931498330932435" />
+      <entry key="M30" value="60.19337516654354" />
+      <entry key="H1" value="99.19802132643966" />
+      <entry key="H2" value="168.50503999017522" />
+      <entry key="H4" value="256.08074850948117" />
+      <entry key="D1" value="402.60917805769486" />
+      <entry key="W1" value="439.42057182700904" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5,
@@ -107,6 +110,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JavaScript Debug.index.html.executor": "Run",
     "JavaScript Debug.personal.html.executor": "Run",
     "JavaScript Debug.qualities.html.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -267,7 +271,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796468733980</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="Moved html to the root for deployment">
+      <option name="closed" value="true" />
+      <created>1796469210568</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796469210568</updated>
+    </task>
+    <task id="LOCAL-00017" summary="Moved html to the root for deployment">
+      <option name="closed" value="true" />
+      <created>1796469246030</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1796469246031</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -289,6 +309,7 @@
     <MESSAGE value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
     <MESSAGE value="fix: changed all &quot;GH&quot; to github icon. hover effect. fixed index.html nav bar misalignment." />
     <MESSAGE value="Completed readme.md and added the screenshots into project dir" />
-    <option name="LAST_COMMIT_MESSAGE" value="Completed readme.md and added the screenshots into project dir" />
+    <MESSAGE value="Moved html to the root for deployment" />
+    <option name="LAST_COMMIT_MESSAGE" value="Moved html to the root for deployment" />
   </component>
 </project>

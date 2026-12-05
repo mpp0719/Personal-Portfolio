@@ -106,8 +106,6 @@
       { selector: '.listen-link', url: 'https://music.youtube.com/playlist?list=PLU0cCc8O9erRHjKv4gwqp_E0wq8CpM_U7&si=Gw9yandL5WjylimU&drli=1' },
       // LinkedIn
       { selector: '.view-link', url: 'https://www.linkedin.com/in/mun-pin-pin-4ab1b3361/' },
-      // Instagram
-      { selector: '.visit-link', url: 'https://www.instagram.com/mpp_0719?bqrl=MWc2NDdlYnRiemMwZw==' },
       // GitHub (personal page)
       { selector: '.card-gh .visit-link', url: 'https://github.com/mpp0719' },
     ];
