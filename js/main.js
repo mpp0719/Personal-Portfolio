@@ -180,7 +180,28 @@
     const submitBtn = form.querySelector('.submit-btn');
     const btnText = submitBtn?.querySelector('.btn-text');
 
-    form.addEventListener('submit', async function(e) {
+    // Form border glow pulse on every keystroke
+    const formFields = form.querySelectorAll('input, select, textarea');
+    formFields.forEach(function (field) {
+      field.addEventListener('input', function () {
+        gsap.to(form, {
+          borderColor: '#56f1e6',
+          boxShadow: '0 0 14px rgba(86, 241, 230, 0.6), 0 0 0 rgba(0,0,0,0)',
+          duration: 0.1,
+          ease: 'power2.out',
+          onComplete: function () {
+            gsap.to(form, {
+              borderColor: '#26313f',
+              boxShadow: 'none',
+              duration: 0.3,
+              ease: 'power2.inOut'
+            });
+          }
+        });
+      });
+    });
+
+    form.addEventListener('submit', function(e) {
       e.preventDefault();
 
       // Get form data
@@ -203,22 +224,41 @@
         return;
       }
 
+      // Build Formspree payload → sends to 0719mpp@gmail.com
+      const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xeakqjjd';
+
       // UI feedback
       submitBtn.disabled = true;
-      if (btnText) btnText.textContent = 'SENDING...';
+      if (btnText) btnText.textContent = 'SENDING…';
+      submitBtn.style.color = '#ea76e2';
 
-      try {
-        // TODO: Replace with actual email sending endpoint
-        // For now, simulate success
-        await simulateEmailSend(data);
-        showFormMessage('Message sent successfully! I\'ll get back to you soon.', 'success');
-        form.reset();
-      } catch (err) {
-        showFormMessage('Failed to send. Please try again or email directly.', 'error');
-      } finally {
-        submitBtn.disabled = false;
-        if (btnText) btnText.textContent = 'SUBMIT';
-      }
+      fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data)
+      })
+        .then(function (res) {
+          if (res.ok) {
+            if (btnText) btnText.textContent = 'SENT';
+            form.reset();
+            setTimeout(function () {
+              submitBtn.disabled = false;
+              if (btnText) btnText.textContent = 'SUBMIT';
+              submitBtn.style.color = '#56f1e6';
+            }, 1500);
+          } else {
+            throw new Error('Formspree rejected');
+          }
+        })
+        .catch(function (err) {
+          if (btnText) btnText.textContent = 'FAILED';
+          submitBtn.style.color = '#ff383c';
+          setTimeout(function () {
+            submitBtn.disabled = false;
+            if (btnText) btnText.textContent = 'SUBMIT';
+            submitBtn.style.color = '#56f1e6';
+          }, 1500);
+        });
     });
   }
 

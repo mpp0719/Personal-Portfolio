@@ -209,6 +209,16 @@
         gsap.from('.contact-form, .contact-divider, .contact-note', {
             opacity: 0, y: 12, duration: 0.28, stagger: 0.05, ease: 'power2.out', delay: 0.9
         });
+
+        // Glitch on heading lines — "Let's build something that matters."
+        glitchCycle('.heading p:nth-of-type(1)', 0.4);
+        glitchCycle('.heading p:nth-of-type(2)', 1.4);
+
+        // Contact card hover effects
+        initContactCardHovers();
+
+        // Contact card icons — fancy animation
+        initContactIcons();
     }
 
     // ============================================================
@@ -1159,6 +1169,51 @@
         }
 
         play();
+    }
+
+    // Contact card hover effects — each card uses its own accent color
+    function initContactCardHovers() {
+        const cardColors = {
+            phone: '#56f1e6',
+            email: '#ea76e2',
+            instagram: '#d5f596'
+        };
+        document.querySelectorAll('.contact-card').forEach(function (card) {
+            const cls = card.classList.contains('phone') ? 'phone' :
+                        card.classList.contains('email') ? 'email' :
+                        card.classList.contains('instagram') ? 'instagram' : null;
+            if (!cls) return;
+            const color = cardColors[cls];
+            card.addEventListener('mouseenter', function () {
+                gsap.to(card, { borderColor: color, boxShadow: '0 0 20px rgba(255,255,255,0.08)', duration: 0.2, ease: 'power2.out' });
+            });
+            card.addEventListener('mouseleave', function () {
+                gsap.to(card, { borderColor: '#26313f', boxShadow: 'none', duration: 0.2, ease: 'power2.out' });
+            });
+        });
+    }
+
+    // Contact card icons — animate only on card hover
+    function initContactIcons() {
+        const cardMap = [
+            { cardCls: 'phone',   iconCls: '.icon-phone',   color: '#56f1e6', orig: '#56F1E6' },
+            { cardCls: 'email',   iconCls: '.icon-mail',    color: '#ea76e2', orig: '#EA76E2' },
+            { cardCls: 'instagram', iconCls: '.icon-instagram', color: '#d5f596', orig: '#D5F596' }
+        ];
+        cardMap.forEach(function (m) {
+            const card = document.querySelector('.contact-card.' + m.cardCls);
+            const iconBox = document.querySelector(m.iconCls);
+            const iconPath = iconBox ? iconBox.querySelector('svg path') : null;
+            if (!card || !iconBox || !iconPath) return;
+            card.addEventListener('mouseenter', function () {
+                gsap.to(iconPath, { stroke: m.color, strokeWidth: 4.5, duration: 0.2, ease: 'power2.out' });
+                gsap.to(iconBox, { scale: 1.1, rotation: m.cardCls === 'instagram' ? 5 : 0, duration: 0.2, ease: 'power2.out' });
+            });
+            card.addEventListener('mouseleave', function () {
+                gsap.to(iconPath, { stroke: m.orig, strokeWidth: 3, duration: 0.2, ease: 'power2.out' });
+                gsap.to(iconBox, { scale: 1, rotation: 0, duration: 0.2, ease: 'power2.out' });
+            });
+        });
     }
 
     // DOM is already ready since this script sits at the bottom of <body>

@@ -4,9 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: js refactor">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: equalizer animation becomes random, fixes the bar flickering.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/contact-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/contact-styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,61 +40,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0198510311719715" />
-      <entry key="MS500" value="2.1509944836151544" />
-      <entry key="S2" value="5.3100434890376915" />
-      <entry key="S5" value="9.40868338690084" />
-      <entry key="S10" value="13.013103096932888" />
-      <entry key="S30" value="17.112219572820766" />
-      <entry key="S60" value="18.820763525670518" />
-      <entry key="M2" value="22.0900499697091" />
-      <entry key="M5" value="31.188040028007933" />
-      <entry key="M10" value="41.199259076621075" />
-      <entry key="M15" value="48.00235798114929" />
-      <entry key="M30" value="64.10498948482494" />
-      <entry key="H1" value="97.1905037284722" />
-      <entry key="H2" value="145.70853487901473" />
-      <entry key="H4" value="190.71471503243887" />
-      <entry key="D1" value="246.97028888857525" />
-      <entry key="W1" value="258.92985357491614" />
+      <entry key="MS100" value="1.0055184254420446" />
+      <entry key="MS500" value="1.5402567601735258" />
+      <entry key="S2" value="4.230172434243911" />
+      <entry key="S5" value="8.403331583621977" />
+      <entry key="S10" value="12.232697248737818" />
+      <entry key="S30" value="16.74321635325682" />
+      <entry key="S60" value="18.636795796355358" />
+      <entry key="M2" value="22.21999631797509" />
+      <entry key="M5" value="33.884626997861815" />
+      <entry key="M10" value="47.665059258168924" />
+      <entry key="M15" value="56.8494467196301" />
+      <entry key="M30" value="76.19839192905492" />
+      <entry key="H1" value="111.01873887728907" />
+      <entry key="H2" value="161.01476038462556" />
+      <entry key="H4" value="207.62033188737306" />
+      <entry key="D1" value="266.298274307426" />
+      <entry key="W1" value="278.8290943637878" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.766071566050177E-173" />
-      <entry key="S5" value="1.0723965976267941E-69" />
-      <entry key="S10" value="3.2747467041387986E-35" />
-      <entry key="S30" value="3.1993314697634466E-12" />
-      <entry key="S60" value="1.788667512357576E-6" />
-      <entry key="M2" value="0.0013374107493053788" />
-      <entry key="M5" value="0.07087709941091892" />
-      <entry key="M10" value="0.2662723236465751" />
-      <entry key="M15" value="0.41510399850021784" />
-      <entry key="M30" value="0.6788207195810931" />
-      <entry key="H1" value="0.9905169267576195" />
-      <entry key="H2" value="1.3296921269771922" />
-      <entry key="H4" value="1.6052227327186765" />
-      <entry key="D1" value="1.9236767500581555" />
-      <entry key="W1" value="1.9888031805825575" />
+      <entry key="S2" value="3.578594939893875E-224" />
+      <entry key="S5" value="4.182972576890988E-90" />
+      <entry key="S10" value="2.0452316682691426E-45" />
+      <entry key="S30" value="1.2693483892021913E-15" />
+      <entry key="S60" value="3.5627915869472196E-8" />
+      <entry key="M2" value="1.8875358505064782E-4" />
+      <entry key="M5" value="0.032386058492177724" />
+      <entry key="M10" value="0.17999154635615086" />
+      <entry key="M15" value="0.31972331214996835" />
+      <entry key="M30" value="0.5957496324557163" />
+      <entry key="H1" value="0.9279322060090742" />
+      <entry key="H2" value="1.2869991813693493" />
+      <entry key="H4" value="1.5792427366107873" />
+      <entry key="D1" value="1.918452395851579" />
+      <entry key="W1" value="1.988030677314978" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8275900940173694" />
-      <entry key="MS500" value="1.9392820870993108" />
-      <entry key="S2" value="5.185752460476447" />
-      <entry key="S5" value="9.332676748896576" />
-      <entry key="S10" value="12.963795405506948" />
-      <entry key="S30" value="17.091644306476862" />
-      <entry key="S60" value="18.80936161335445" />
-      <entry key="M2" value="22.08367004018492" />
-      <entry key="M5" value="31.252588305958064" />
-      <entry key="M10" value="41.45992364709446" />
-      <entry key="M15" value="48.412446967431784" />
-      <entry key="M30" value="64.77984224509206" />
-      <entry key="H1" value="98.17783974861845" />
-      <entry key="H2" value="147.0358770034919" />
-      <entry key="H4" value="192.3184333817685" />
-      <entry key="D1" value="248.8936489670903" />
-      <entry key="W1" value="260.9186095527437" />
+      <entry key="MS100" value="0.9568258435567115" />
+      <entry key="MS500" value="1.509167981180428" />
+      <entry key="S2" value="4.203628512366933" />
+      <entry key="S5" value="8.368793191808015" />
+      <entry key="S10" value="12.202346694386176" />
+      <entry key="S30" value="16.72794964139184" />
+      <entry key="S60" value="18.6280832785644" />
+      <entry key="M2" value="22.21461926515261" />
+      <entry key="M5" value="33.912271675765275" />
+      <entry key="M10" value="47.840325324578686" />
+      <entry key="M15" value="57.16468188207689" />
+      <entry key="M30" value="76.79034532140312" />
+      <entry key="H1" value="111.94353394428778" />
+      <entry key="H2" value="162.29940633774999" />
+      <entry key="H4" value="209.19805523169003" />
+      <entry key="D1" value="268.2164043298148" />
+      <entry key="W1" value="280.81707691920195" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -178,7 +181,7 @@
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
       <workItem from="1796379611904" duration="10048000" />
-      <workItem from="1796454330380" duration="356000" />
+      <workItem from="1796454330380" duration="2439000" />
     </task>
     <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
       <option name="closed" value="true" />
@@ -220,7 +223,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796454375097</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="fix: equalizer animation becomes random, fixes the bar flickering.">
+      <option name="closed" value="true" />
+      <created>1796454713512</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796454713512</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -237,6 +248,7 @@
     <MESSAGE value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
     <MESSAGE value="fix: contribution graph animation freezes if cursor move out halfway." />
     <MESSAGE value="fix: js refactor" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix: js refactor" />
+    <MESSAGE value="fix: equalizer animation becomes random, fixes the bar flickering." />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: equalizer animation becomes random, fixes the bar flickering." />
   </component>
 </project>
