@@ -4,20 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: changed all &quot;GH&quot; to github icon. hover effect. fixed index.html nav bar misalignment.">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/About.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Contact.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Education.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Home.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Personal Detail.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Personal qualities.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/Projects.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/index-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index-styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/personal-styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/personal-styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/education.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/personal.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/personal.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/projects.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/projects.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/html/qualities.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/qualities.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000042133872" />
-      <entry key="S30" value="1.003911993675237" />
-      <entry key="S60" value="1.1295998537262173" />
-      <entry key="M2" value="2.098803410965825" />
-      <entry key="M5" value="8.299498229314514" />
-      <entry key="M10" value="16.49961767697376" />
-      <entry key="M15" value="21.670365373924067" />
-      <entry key="M30" value="35.70192175935541" />
-      <entry key="H1" value="70.54507231843037" />
-      <entry key="H2" value="135.7930394009728" />
-      <entry key="H4" value="213.54486178238426" />
-      <entry key="D1" value="334.6632668339609" />
-      <entry key="W1" value="363.8302600224154" />
+      <entry key="MS100" value="1.0376815156607384" />
+      <entry key="MS500" value="1.5738539389694388" />
+      <entry key="S2" value="3.959103722259884" />
+      <entry key="S5" value="9.14636543154808" />
+      <entry key="S10" value="15.348046787118838" />
+      <entry key="S30" value="24.96315403703672" />
+      <entry key="S60" value="28.940480801466787" />
+      <entry key="M2" value="31.323894223175824" />
+      <entry key="M5" value="33.888405549433244" />
+      <entry key="M10" value="39.17395190958757" />
+      <entry key="M15" value="44.339491437797456" />
+      <entry key="M30" value="58.91794166417497" />
+      <entry key="H1" value="93.06451192616899" />
+      <entry key="H2" value="158.30559550473598" />
+      <entry key="H4" value="238.32817651027935" />
+      <entry key="D1" value="366.21391187927355" />
+      <entry key="W1" value="397.4487112559276" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.6714401018641834E-17" />
-      <entry key="MS500" value="6.704552382277973E-4" />
-      <entry key="S2" value="0.25907094165562794" />
-      <entry key="S5" value="0.8796635509847741" />
-      <entry key="S10" value="1.3255412215823474" />
-      <entry key="S30" value="1.7435005957809684" />
-      <entry key="S60" value="1.867317885982575" />
-      <entry key="M2" value="1.9325119076693433" />
-      <entry key="M5" value="1.9727243325802575" />
-      <entry key="M10" value="1.9863285377002198" />
-      <entry key="M15" value="1.9914360449751312" />
-      <entry key="M30" value="2.020579981762443" />
-      <entry key="H1" value="2.18837808989908" />
-      <entry key="H2" value="2.582242241251176" />
-      <entry key="H4" value="3.0626839372688712" />
-      <entry key="D1" value="3.795944021042933" />
-      <entry key="W1" value="3.969379163334426" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="6.604385352761575E-139" />
+      <entry key="S5" value="8.070158752142185E-56" />
+      <entry key="S10" value="4.0149115154627854E-28" />
+      <entry key="S30" value="1.170890673992373E-9" />
+      <entry key="S60" value="4.8391087311095255E-5" />
+      <entry key="M2" value="0.009837749057179613" />
+      <entry key="M5" value="0.23865790617651078" />
+      <entry key="M10" value="0.6908850490361009" />
+      <entry key="M15" value="0.9849242682753383" />
+      <entry key="M30" value="1.421000672595435" />
+      <entry key="H1" value="1.8351918702919203" />
+      <entry key="H2" value="2.36470266357215" />
+      <entry key="H4" value="2.9308389901038496" />
+      <entry key="D1" value="3.7682070912990455" />
+      <entry key="W1" value="3.965222668978175" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.6285066872609142" />
-      <entry key="MS500" value="0.9114347340325621" />
-      <entry key="S2" value="1.1212432133722114" />
-      <entry key="S5" value="1.6676903981778435" />
-      <entry key="S10" value="2.152489900575334" />
-      <entry key="S30" value="2.666771565905247" />
-      <entry key="S60" value="2.9522792334062515" />
-      <entry key="M2" value="4.006178202679787" />
-      <entry key="M5" value="10.260197250460681" />
-      <entry key="M10" value="18.479297736870148" />
-      <entry key="M15" value="23.657155162591245" />
-      <entry key="M30" value="37.71979183410965" />
-      <entry key="H1" value="72.7313512401301" />
-      <entry key="H2" value="138.3733946767485" />
-      <entry key="H4" value="216.60607824998226" />
-      <entry key="D1" value="338.45882884705213" />
-      <entry key="W1" value="367.7995798862514" />
+      <entry key="MS100" value="0.9954106454009697" />
+      <entry key="MS500" value="1.560155814378982" />
+      <entry key="S2" value="3.9084142538069973" />
+      <entry key="S5" value="9.087418526350932" />
+      <entry key="S10" value="15.304286381838814" />
+      <entry key="S30" value="24.943561971039372" />
+      <entry key="S60" value="28.92989976373319" />
+      <entry key="M2" value="31.328059109114978" />
+      <entry key="M5" value="34.12333193088094" />
+      <entry key="M10" value="39.86137602907191" />
+      <entry key="M15" value="45.321349857097374" />
+      <entry key="M30" value="60.33665146589181" />
+      <entry key="H1" value="94.89775058498945" />
+      <entry key="H2" value="160.66847368168484" />
+      <entry key="H4" value="241.25756294187195" />
+      <entry key="D1" value="369.9817317078437" />
+      <entry key="W1" value="401.4138735379976" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,22 +113,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;JavaScript Debug.personal.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.qualities.html.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/home-page&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.personal.html.executor": "Run",
+    "JavaScript Debug.qualities.html.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feature/home-page",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "D:/temp/Personal-Portfolio/screenshots",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -255,7 +254,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796462192674</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="fix: changed all &quot;GH&quot; to github icon. hover effect. fixed index.html nav bar misalignment.">
+      <option name="closed" value="true" />
+      <created>1796467087549</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796467087549</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -275,6 +282,7 @@
     <MESSAGE value="fix: equalizer animation becomes random, fixes the bar flickering." />
     <MESSAGE value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
     <MESSAGE value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
-    <option name="LAST_COMMIT_MESSAGE" value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
+    <MESSAGE value="fix: changed all &quot;GH&quot; to github icon. hover effect. fixed index.html nav bar misalignment." />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: changed all &quot;GH&quot; to github icon. hover effect. fixed index.html nav bar misalignment." />
   </component>
 </project>
