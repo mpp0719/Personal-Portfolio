@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
       <change beforePath="$PROJECT_DIR$/css/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/globals.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/html/contact.html" beforeDir="false" afterPath="$PROJECT_DIR$/html/contact.html" afterDir="false" />
@@ -44,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2030340671474749" />
-      <entry key="MS500" value="2.714673991407304" />
-      <entry key="S2" value="6.335017955385091" />
-      <entry key="S5" value="10.593088826311407" />
-      <entry key="S10" value="15.991591671453712" />
-      <entry key="S30" value="30.46689810005673" />
-      <entry key="S60" value="39.294639430062894" />
-      <entry key="M2" value="45.380264824891285" />
-      <entry key="M5" value="49.89537796183408" />
-      <entry key="M10" value="54.5317439629509" />
-      <entry key="M15" value="61.26674806689064" />
-      <entry key="M30" value="83.39733417372987" />
-      <entry key="H1" value="123.48416058884096" />
-      <entry key="H2" value="181.4115700413329" />
-      <entry key="H4" value="238.4439087512192" />
-      <entry key="D1" value="314.3365507139628" />
-      <entry key="W1" value="331.08103523448654" />
+      <entry key="MS100" value="1.1632670374093705" />
+      <entry key="MS500" value="2.2339828147112555" />
+      <entry key="S2" value="5.230970154416881" />
+      <entry key="S5" value="9.961227309119248" />
+      <entry key="S10" value="15.52033946547959" />
+      <entry key="S30" value="23.44684833075423" />
+      <entry key="S60" value="26.431370292284786" />
+      <entry key="M2" value="28.135178976350037" />
+      <entry key="M5" value="29.234042675205067" />
+      <entry key="M10" value="29.756992535485168" />
+      <entry key="M15" value="30.909952012519675" />
+      <entry key="M30" value="41.38769704497153" />
+      <entry key="H1" value="75.82439306702254" />
+      <entry key="H2" value="140.5573381116241" />
+      <entry key="H4" value="216.1544493528972" />
+      <entry key="D1" value="331.6327537366948" />
+      <entry key="W1" value="359.135606460366" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="6.528673613687954E-231" />
-      <entry key="S10" value="8.080020800522699E-116" />
-      <entry key="S30" value="4.3231883756436285E-39" />
-      <entry key="S60" value="6.575095722226116E-20" />
-      <entry key="M2" value="2.5641949462211516E-10" />
-      <entry key="M5" value="1.457405580905594E-4" />
-      <entry key="M10" value="0.012074336478791496" />
-      <entry key="M15" value="0.05278555361643813" />
-      <entry key="M30" value="0.24206621070234383" />
-      <entry key="H1" value="0.5914954967216988" />
-      <entry key="H2" value="1.0275332114533424" />
-      <entry key="H4" value="1.4110996583657933" />
-      <entry key="D1" value="1.8827926471446361" />
-      <entry key="W1" value="1.982709125670016" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.3917360471992492E-270" />
+      <entry key="S30" value="1.1164834557409894E-90" />
+      <entry key="S60" value="1.0566378072646221E-45" />
+      <entry key="M2" value="3.2505965718074206E-23" />
+      <entry key="M5" value="1.0110793521504187E-9" />
+      <entry key="M10" value="3.1802823641220485E-5" />
+      <entry key="M15" value="0.0010067385182453632" />
+      <entry key="M30" value="0.033429892035987306" />
+      <entry key="H1" value="0.21981222565934397" />
+      <entry key="H2" value="0.6263918066175587" />
+      <entry key="H4" value="1.1017493094903248" />
+      <entry key="D1" value="1.8067164978960142" />
+      <entry key="W1" value="1.9710610651749159" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.147181910512662" />
-      <entry key="MS500" value="2.689865591846701" />
-      <entry key="S2" value="6.320954421869854" />
-      <entry key="S5" value="10.583309367409008" />
-      <entry key="S10" value="15.976913817788677" />
-      <entry key="S30" value="30.43800779689692" />
-      <entry key="S60" value="39.270267354299214" />
-      <entry key="M2" value="45.36434337982675" />
-      <entry key="M5" value="49.888014650490376" />
-      <entry key="M10" value="54.53954901170164" />
-      <entry key="M15" value="61.316109701022505" />
-      <entry key="M30" value="83.63649192770748" />
-      <entry key="H1" value="124.07296717680069" />
-      <entry key="H2" value="182.43687828982326" />
-      <entry key="H4" value="239.85347731674784" />
-      <entry key="D1" value="316.2189980133752" />
-      <entry key="W1" value="333.06369222766233" />
+      <entry key="MS100" value="1.1148508107317645" />
+      <entry key="MS500" value="2.2146977606151355" />
+      <entry key="S2" value="5.219359893599965" />
+      <entry key="S5" value="9.952179120787676" />
+      <entry key="S10" value="15.513119463084704" />
+      <entry key="S30" value="23.44311688120597" />
+      <entry key="S60" value="26.42925056329845" />
+      <entry key="M2" value="28.134046157938553" />
+      <entry key="M5" value="29.2335706184107" />
+      <entry key="M10" value="29.756773822619163" />
+      <entry key="M15" value="30.910733199947167" />
+      <entry key="M30" value="41.42064477781847" />
+      <entry key="H1" value="76.0431656970394" />
+      <entry key="H2" value="141.18235337098804" />
+      <entry key="H4" value="217.25499312301545" />
+      <entry key="D1" value="333.4391371564136" />
+      <entry key="W1" value="361.1066154586426" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -185,7 +184,7 @@
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
       <workItem from="1796379611904" duration="10048000" />
-      <workItem from="1796454330380" duration="4018000" />
+      <workItem from="1796454330380" duration="4637000" />
     </task>
     <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
       <option name="closed" value="true" />
@@ -243,7 +242,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796457051010</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji.">
+      <option name="closed" value="true" />
+      <created>1796462192674</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796462192674</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -262,6 +269,7 @@
     <MESSAGE value="fix: js refactor" />
     <MESSAGE value="fix: equalizer animation becomes random, fixes the bar flickering." />
     <MESSAGE value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: contact.html animations. contact card border glows on every keystroke, card hover effect, form submit invokes formspree.io api and sents email to me." />
+    <MESSAGE value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: changed all arrows to svg instead of built in ascii. browsers render them as emoji." />
   </component>
 </project>
