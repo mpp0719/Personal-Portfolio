@@ -911,17 +911,20 @@
         });
     }
 
-    // Music equalizer — 8 vertical bars on card-ytm, random wave (bars hardcoded in HTML)
+    // Music equalizer — 8 vertical bars on card-ytm, music-like random wave (bars hardcoded in HTML)
     function initEqBars() {
         const bars = Array.from(document.querySelectorAll('.eq-bar'));
         if (!bars.length) return;
-        gsap.to(bars, {
-            scaleY: () => Math.random() * 0.8 + 0.2,
-            duration: () => Math.random() * 0.2 + 0.1,
-            repeat: -1,
-            yoyo: true,
-            ease: 'power2.inOut',
-            stagger: 0.05
+        bars.forEach(function (bar) {
+            gsap.to(bar, {
+                scaleY: () => Math.random() * 0.9 + 0.1,
+                duration: () => Math.random() * 0.6 + 0.3,
+                repeat: -1,
+                yoyo: true,
+                ease: 'sine.inOut',
+                delay: Math.random() * 0.5,
+                repeatRefresh: true
+            });
         });
     }
 

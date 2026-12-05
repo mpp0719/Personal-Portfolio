@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="feat: personal.html animations. gh contribution mock, eq bar, story ring.">
+    <list default="true" id="73f14f66-c6e6-4e9a-a953-5222400845dc" name="Changes" comment="fix: js refactor">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/animations.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/animations.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0065312491453227" />
-      <entry key="MS500" value="1.5023172932830438" />
-      <entry key="S2" value="3.910930065642099" />
-      <entry key="S5" value="7.279961869774" />
-      <entry key="S10" value="10.69651469650519" />
-      <entry key="S30" value="16.587784587408755" />
-      <entry key="S60" value="19.31873359982289" />
-      <entry key="M2" value="21.2463854762382" />
-      <entry key="M5" value="25.59730730418962" />
-      <entry key="M10" value="31.855494130349634" />
-      <entry key="M15" value="36.692273594192066" />
-      <entry key="M30" value="50.45144567568003" />
-      <entry key="H1" value="82.53585421279253" />
-      <entry key="H2" value="129.97945473692204" />
-      <entry key="H4" value="173.58802056505388" />
-      <entry key="D1" value="227.60218623931385" />
-      <entry key="W1" value="239.0247594963744" />
+      <entry key="MS100" value="1.0198510311719715" />
+      <entry key="MS500" value="2.1509944836151544" />
+      <entry key="S2" value="5.3100434890376915" />
+      <entry key="S5" value="9.40868338690084" />
+      <entry key="S10" value="13.013103096932888" />
+      <entry key="S30" value="17.112219572820766" />
+      <entry key="S60" value="18.820763525670518" />
+      <entry key="M2" value="22.0900499697091" />
+      <entry key="M5" value="31.188040028007933" />
+      <entry key="M10" value="41.199259076621075" />
+      <entry key="M15" value="48.00235798114929" />
+      <entry key="M30" value="64.10498948482494" />
+      <entry key="H1" value="97.1905037284722" />
+      <entry key="H2" value="145.70853487901473" />
+      <entry key="H4" value="190.71471503243887" />
+      <entry key="D1" value="246.97028888857525" />
+      <entry key="W1" value="258.92985357491614" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="4.393283138719371E-121" />
-      <entry key="S5" value="7.196406339177958E-49" />
-      <entry key="S10" value="8.483163524993464E-25" />
-      <entry key="S30" value="9.46642386214661E-9" />
-      <entry key="S60" value="9.729554903563985E-5" />
-      <entry key="M2" value="0.009863850619085826" />
-      <entry key="M5" value="0.15762264353850364" />
-      <entry key="M10" value="0.3970839776475735" />
-      <entry key="M15" value="0.5418276208360017" />
-      <entry key="M30" value="0.7755453559453052" />
-      <entry key="H1" value="1.0587366749224394" />
-      <entry key="H2" value="1.3747196020236725" />
-      <entry key="H4" value="1.6321753530854965" />
-      <entry key="D1" value="1.9290227448307233" />
-      <entry key="W1" value="1.9895918110045743" />
+      <entry key="S2" value="3.766071566050177E-173" />
+      <entry key="S5" value="1.0723965976267941E-69" />
+      <entry key="S10" value="3.2747467041387986E-35" />
+      <entry key="S30" value="3.1993314697634466E-12" />
+      <entry key="S60" value="1.788667512357576E-6" />
+      <entry key="M2" value="0.0013374107493053788" />
+      <entry key="M5" value="0.07087709941091892" />
+      <entry key="M10" value="0.2662723236465751" />
+      <entry key="M15" value="0.41510399850021784" />
+      <entry key="M30" value="0.6788207195810931" />
+      <entry key="H1" value="0.9905169267576195" />
+      <entry key="H2" value="1.3296921269771922" />
+      <entry key="H4" value="1.6052227327186765" />
+      <entry key="D1" value="1.9236767500581555" />
+      <entry key="W1" value="1.9888031805825575" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9589031910454363" />
-      <entry key="MS500" value="1.4885519050019378" />
-      <entry key="S2" value="3.9026498920865382" />
-      <entry key="S5" value="7.269017597359" />
-      <entry key="S10" value="10.67012026635928" />
-      <entry key="S30" value="16.553234921342057" />
-      <entry key="S60" value="19.294076693840605" />
-      <entry key="M2" value="21.24103828581853" />
-      <entry key="M5" value="25.74598636420866" />
-      <entry key="M10" value="32.24594727099715" />
-      <entry key="M15" value="37.22856802763108" />
-      <entry key="M30" value="51.222901919503784" />
-      <entry key="H1" value="83.5913989419086" />
-      <entry key="H2" value="131.35184542672394" />
-      <entry key="H4" value="175.21871579221715" />
-      <entry key="D1" value="229.53089957354635" />
-      <entry key="W1" value="241.01430524618826" />
+      <entry key="MS100" value="0.8275900940173694" />
+      <entry key="MS500" value="1.9392820870993108" />
+      <entry key="S2" value="5.185752460476447" />
+      <entry key="S5" value="9.332676748896576" />
+      <entry key="S10" value="12.963795405506948" />
+      <entry key="S30" value="17.091644306476862" />
+      <entry key="S60" value="18.80936161335445" />
+      <entry key="M2" value="22.08367004018492" />
+      <entry key="M5" value="31.252588305958064" />
+      <entry key="M10" value="41.45992364709446" />
+      <entry key="M15" value="48.412446967431784" />
+      <entry key="M30" value="64.77984224509206" />
+      <entry key="H1" value="98.17783974861845" />
+      <entry key="H2" value="147.0358770034919" />
+      <entry key="H4" value="192.3184333817685" />
+      <entry key="D1" value="248.8936489670903" />
+      <entry key="W1" value="260.9186095527437" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -107,6 +108,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JavaScript Debug.personal.html.executor": "Run",
     "JavaScript Debug.qualities.html.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -175,7 +177,8 @@
       <option name="presentableId" value="Default" />
       <updated>1796359468320</updated>
       <workItem from="1796359473578" duration="4326000" />
-      <workItem from="1796379611904" duration="9397000" />
+      <workItem from="1796379611904" duration="10048000" />
+      <workItem from="1796454330380" duration="356000" />
     </task>
     <task id="LOCAL-00006" summary="feat: qualities.html text animation effect.">
       <option name="closed" value="true" />
@@ -201,7 +204,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796407834816</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="fix: contribution graph animation freezes if cursor move out halfway.">
+      <option name="closed" value="true" />
+      <created>1796408179585</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796408179585</updated>
+    </task>
+    <task id="LOCAL-00010" summary="fix: js refactor">
+      <option name="closed" value="true" />
+      <created>1796454375097</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796454375097</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -216,6 +235,8 @@
     <MESSAGE value="feat: qualities.html text animation effect." />
     <MESSAGE value="fix: qualities.html qualities card flipping issues." />
     <MESSAGE value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: personal.html animations. gh contribution mock, eq bar, story ring." />
+    <MESSAGE value="fix: contribution graph animation freezes if cursor move out halfway." />
+    <MESSAGE value="fix: js refactor" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: js refactor" />
   </component>
 </project>
